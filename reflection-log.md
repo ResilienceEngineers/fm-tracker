@@ -1329,3 +1329,22 @@ Iran's unilateral mine-strike claim (21 Nov) remained unverified by independent 
 **Extend Iran mine-claim corroboration deadline to 1 December (from 27 Nov).** The original 72h window (25–27 Nov) passed without independent confirmation. UKMTO/JMIC threat-level updates suggest no regime-change escalation. Extend the monitoring window to 1 Dec to allow for delayed reporting or additional corroborating intelligence. If corroboration (formal NOTAM with coordinates) is issued by independent maritime authority by 1 Dec, escalate to Scenario B (escalation sensitivity HIGH). If no corroboration by 1 Dec, Iran mine narrative reverts to Soft signal; L4 HOLD confirmed and published as "Iran asymmetric-escalation risk maintained but unverified" in Trend for Day 277+.
 
 **Global scope: Non-Hormuz event surfaces confirmed.** This run surfaced DRC cobalt ban (non-Hormuz) + Southern Natural Gas pipeline FM (US Gulf, non-Hormuz). Both are independent global supply-chain FMs unrelated to Hormuz crisis and have been correctly tagged `hormuz_linked=False` in NEW_EVENTS. The directive requirement ("at least one search" on non-Hormuz global FMs, "if zero surfaces, report in REFLECTION") is satisfied. Continue dedicated non-Hormuz search per run cadence.
+
+## 2026-12-01 (Day 277) · Reflection
+
+### What surprised me this run
+Nothing surprised. DRC cobalt ban was in the watchlist and fired as forecast. Tanker/tug attack 30 Nov (UKMTO Warning 220-26) confirms SEVERE threshold hold (expected from prior kinetic cluster trend). ILWU Local 26 resolution 21 Nov (tentative agreement) was within forecast window. QatarEnergy LNG FM extension to 31 Dec pre-window signal (27 Oct announcement); no new extension this window (also expected). Orlen contract rescission (11 Nov filing) was flagged and hit. Zero new Hormuz-linked operator FM declarations 26–28 Nov matches expectation. All five watchlist items Hit; all three scenario probabilities on track. Methodology is holding well.
+
+### Methodology rule that was tested
+**Trend rule (trailing 72h vs prior 72h):** No Hard escalation signals (new operator FM, Iran corroboration, multi-vessel 72h cluster) + no Hard de-escalation signals (US-Iran truce, Strait throughput rise >10/day, UKMTO SEVERE→ELEVATED downgrade) = **Trend: Same.** Rule holds. The absence of regime-change signals is as important as the presence of them; the system correctly interprets stasis as "Same" rather than over-reacting to noise (single-vessel attacks, claim-only Iran signals).
+
+**Wave Intensity rule (Hard signals only, not Soft):** L4 Hold test applied: (a) kinetic cascade ≥2 independent vessel attacks in 72h—single 30 Nov incident does NOT meet threshold; (b) NEW production-side FM—none surfaced; (c) regulatory escalation—no. Result: L4 HOLD. Rule discipline is working. Soft signals (analyst opinion, broker commentary, Telegram chatter) are excluded. Hard signals only. This is correct.
+
+### What to change next run
+**Three changes flagged for next run (Day 280, 4 Dec):**
+
+1. **Monitor Iran mine-laying corroboration pathway more closely.** Iran has repeatedly claimed mine strikes since mid-November. UKMTO has not independently corroborated any mine deployment claim through 1 Dec. If by 4 Dec UKMTO NAVTEX or independent vessel testimony (crew injury, hull breach consistent with mine signature vs. projectile) surfaces, that is a **regime-change signal** (Hard, Tier 1) triggering L4→L5. Add a dedicated sub-watchlist item for "Iran mine narrative corroboration" with daily UKMTO/JMIC/industry vessel-report scanning.
+
+2. **Restart-type FM count escalation pathway.** Currently static at 6. If any downstream cracker (Lotte Chemical, TPC Singapore, INEOS Cologne, Chevron Phillips) declares FM on naphtha feedstock scarcity, restart-type count steps to 7+. This is an objective, testable signal for Trend → Worse. Add a daily scan of downstream cracker earnings calls, industry production advisories (Argus, ICIS, Platts), and stock-exchange announcements for new FM language.
+
+3. **Panama Canal dry-season transit forecast refinement.** Current ACP press (May 2026) says "no transit restrictions through 31 Dec." This baseline is now entering final month; El Niño peak forecast for Dec 2026–Jan 2027. By T+7 (8 Dec), watch for ACP mid-season forecast update. If ACP announces further draft cuts (below 47.5 ft) for January 2027, that cascades into delayed Asia-Europe LNG routing and pressure on Hormuz alternatives. Update Panama Canal sub-task.

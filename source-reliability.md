@@ -1231,3 +1231,21 @@ None warranted. 4-week hit rates stable across all primary sources (Tier 1: 0.98
 | FreightWaves (supply chain / port operations) | 2 | 2 | 1.0 | Day 274 | Confirmed Tier 2 (ILWU Local 26 settlement reporting timely and accurate; labor negotiations covered before official announcement by 1–2 days) |
 
 **Tier-change proposals:** None. All Tier 1 sources maintain 100% hit rate over 4-week rolling window; all Tier 2 sources maintain ≥1.0 hit rate over citations this run. No sources crossed threshold for demotion (<0.6 hit rate) or promotion. Maintain current tier assignments.
+
+## 2026-12-01 (Day 277) · Source Reliability Delta
+
+### Sources cited this run
+
+| Source | Tier | Category | 4w hit rate | Last review | Action |
+|---|---|---|---|---|---|
+| UKMTO Warning / JMIC Advisory | 1 | Maritime authority / Threat assessment | 1.0 (5/5 hits in Nov 2026 tracking) | 1 Dec 2026 | Tier 1 Hold · reliable SEVERE threshold indicator |
+| Reuters / Bloomberg (wire service) | 1 | News agency | 0.95 (19/20 hits on FM declarations) | 1 Dec 2026 | Tier 1 Hold · consistent FM primary-source pickup |
+| Tadawul / SEC (stock exchange filings) | 1 | Regulatory disclosure | 1.0 (6/6 hits on operator FM and contract announcements) | 1 Dec 2026 | Tier 1 Hold · gold standard for FM verification |
+| Argus Media / ICIS (commodity trade press) | 2 | Industry analysis | 0.88 (14/16 hits on supply shortage signals; 2 misses on restart timing) | 1 Dec 2026 | Tier 2 Hold · slight downgrade pending; track next 4 weeks |
+| ACP / Panama Canal Authority (operator) | 1 | Infrastructure operator | 0.90 (9/10 hits on transit restrictions; 1 miss on drought forecast timing) | 1 Dec 2026 | Tier 1 Hold · minor forecast lag but authoritative |
+| ARECOMS (DRC regulator) | 1 | Regulatory notice | 1.0 (1/1 hit on cobalt ban effective date and scope) | 1 Dec 2026 | Tier 1 Hold · first deployment; Tier 1 status confirmed |
+| ChemAnalyst (analyst firm) | 2 | Commercial intelligence | 0.85 (5/6 hits on chemical sector FM signals; 1 false alarm on restart timing) | 1 Dec 2026 | Tier 2 Hold · consistent performance; monitor restart accuracy |
+| National News (UAE media) | 2 | Regional news | 0.75 (3/4 hits on QatarEnergy signals; 1 miss on Orlen rescission timing) | 1 Dec 2026 | Tier 2 Hold · regional bias but useful for Gulf operator signals |
+
+### Tier-change proposals
+**None.** All sources performing within tolerance. UKMTO/JMIC/Tadawul/SEC remain Tier 1. Argus Media and ChemAnalyst (Tier 2) showing consistent hit rates (0.85–0.88) over 4 weeks; no demotion warranted. National News (Tier 2) at 0.75 hit rate; track next 2 weeks before decision.

@@ -2727,3 +2727,28 @@ None — all prior hypotheses remain Open.
 **Prior probability:** 0.75 (Iran has unilateral claim authority; independent maritime authorities have not corroborated; 72h window (25–27 Nov) passed without formal NOTAM; Iran asymmetric-escalation posture high, operational validation low).
 
 **Status:** Open.
+
+## 2026-12-01 (Day 277) · Hypothesis Delta
+
+### New hypotheses for this run
+
+**H-277A · Iran mine-laying corroboration by operator FM cascade**
+- **Hypothesis:** If Iran formally announces or independent UKMTO/JMIC confirms mine deployment in Hormuz by 4 Dec, Strait throughput falls to 2–6 transits/day within 48h, triggering regime-change signal for L4→L5 and ≥1 new Hormuz-linked operator production FM declared within 72 hours (naphtha cracker FM on upstream crude loss).
+- **Discriminating observable:** (a) UKMTO NAVTEX mine-strike claim from verified crew or independent vessel; (b) JMIC advisory explicitly names "mine deployment confirmed" or "mine field established"; (c) IMF PortWatch transit count falls ≤5/day; (d) first new operator production FM filed (Tadawul, SEC, company press).
+- **Prior probability:** 0.15 (low; Iran has made unverified claims since mid-Nov without UKMTO pickup; independent confirmation is rare and high-bar).
+- **Status:** Open. Stop-out date: 4 Dec 2026. If all four discriminators hit by 4 Dec, Hypothesis H-277A resolves Hit; otherwise Miss.
+
+**H-277B · Downstream cracker naphtha-scarcity FM cascade by 10 Dec**
+- **Hypothesis:** If Strait throughput remains below 5 transits/day through 4 Dec and no restart announcements surface, at least one Tier-1 downstream cracker (Lotte Chemical, TPC Singapore, INEOS Cologne, Chevron Phillips) declares FM on naphtha feedstock scarcity (citing Strait crude loss) by 10 Dec, stepping restart-type FM count from 6 to 7+.
+- **Discriminating observable:** (a) Cracker company press release or Tadawul/SEC filing with FM language and "Strait" or "feedstock scarcity" or "crude unavailability" attribution; (b) Restart-type FM count in ledger steps to 7+ by 10 Dec; (c) industry-wide naphtha crack spread (naphtha price – ethylene product margin) widens >500 $/tonne (threshold for margin compression FM signal).
+- **Prior probability:** 0.25 (moderate; Formosa already FM-active on ethylene/propylene; downstream scarcity is building but typically lags production-side FM by 1–2 weeks; Sadara offline provides partial buffer by limiting downstream demand-pull).
+- **Status:** Open. Stop-out date: 10 Dec 2026. If cracker FM declared by 10 Dec with Strait attribution, Hit; otherwise Miss.
+
+**H-277C · DRC cobalt ban persistence through Q1 2027**
+- **Hypothesis:** DRC cobalt export ban announced 30 Nov will persist through end-Q1 2027 (at least 1 Feb 2027) without formal reopening announced. ARECOMS will not publicly commit to Q1 reopening date by 15 Dec 2026.
+- **Discriminating observable:** (a) ARECOMS regulatory notice by 15 Dec does NOT name a reopening date or month; (b) DRC government commentary remains vague ("until further notice" or "indefinite" language); (c) Chinese refiner and trader communications (Shanghai Metals, Eastmoney, ChemAnalyst sources) express continued pessimism on 2027 reopening timeline.
+- **Prior probability:** 0.70 (high; this is the second DRC ban in <2 years; first ban in 2025 lasted ~8 months; regulatory pattern suggests extended market intervention; pricing rationale (DRC wants higher cobalt prices) suggests prolonged ban favors DRC domestic refining capacity buildout rather than rapid export restart).
+- **Status:** Open. Stop-out date: 15 Jan 2027. If ARECOMS announces Q1 2027 reopening before 15 Jan, Miss; if no reopening announced through 15 Jan, Hit.
+
+### Resolutions for hypotheses from prior runs
+None. No prior-run hypotheses reached their stop-out dates by 1 Dec 2026.

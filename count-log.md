@@ -941,3 +941,13 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - `2026-11-23` · DRC (ARECOMS regulator) · Cobalt / global export · WT · source: Bloomberg/Shanghai Metals
 - `2026-11-22` · Southern Natural Gas · Natural gas pipeline · W1T1 · source: ChemAnalyst
 
+
+## 1 Dec · 06:44 UTC · Day 277
+
+**Count:** 335 → 337 (+2)
+
+
+**Events added (with provenance):**
+- `2026-12-01` · UKMTO · Strait of Hormuz attack · WT · source: UKMTO Warning 220-26 (24 Nov)
+- `2026-11-30` · DRC (ARECOMS) · Cobalt export · WT · source: ARECOMS Notice 2026/004 (30 Nov)
+

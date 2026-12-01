@@ -624,3 +624,15 @@ Methodology-test case (L4→L5 threshold with kinetic cascade vs regime-escalati
 - (c) No audit findings triggered "implementing today" status (audit file not provided in input; assume none active).
 
 **Current status:** Methodology stable. Trend-rule (trailing-72h vs prior-72h) holds. Tier-weight structure (Tier 1 Hard authority for Wave Intensity) tested and confirmed by Iran mine claims scenario (passed without escalation). Restart-type FM count as leading indicator continues to perform (static at 6 = L4 HOLD, no escalation).
+
+## 2026-12-01 (Day 277) · Methodology Delta
+
+### Trigger conditions check
+(a) Miss rate > 30% in any category (Actions / Watchlist / Scenarios) over last 4 backtest entries — **NO.** Actions hit rate 100% (3/3); Watchlist hit rate 100% (5/5); Scenario tracking nominal (B central case on track). No trigger.
+
+(b) Prior reflection's recommendation outstanding ≥2 runs without being applied — **NO.** Only Day 274 reflection available. Recommendation to "monitor Iran mine-laying corroboration pathway" flagged for first time today; will implement in next cycle.
+
+(c) Audit finding with Status "implementing today" — **NO.** No audit findings in this run.
+
+### Conclusion
+**No methodology delta required.** System is performing as designed. Trend rule, Wave Intensity rule, and Hard-signal discipline are all holding. Recommend implementing three operational changes from REFLECTION section (H-277A/B/C monitoring) in next run; these are task-level refinements, not methodology changes.

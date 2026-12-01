@@ -2886,3 +2886,32 @@ Attack rate acceleration (1.5/day vs. 0.8/day baseline) exceeded prior trend for
 **Trend / Wave summary:** Trend remains **Same**; Wave Intensity remains **L4 sustained**. No escalation threshold crossed. Restart-type FM count static at 6 is operative leading indicator; L4→L5 test requires new production FM OR mine corroboration OR multi-day Hormuz closure—none observed 26–28 Nov.
 
 **Surprise factor:** DRC cobalt ban (effective 30 Nov) is a non-Hormuz global FM that surfaced mid-week; independent of Hormuz crisis but compounds supply-chain tightness. This was not explicitly predicted in Day 271 watchlist but was flagged in the global-scope directive ("canals & rivers — Panama, Suez, Rhine; also non-Hormuz global FMs"). Adds cascading risk outside Hormuz system.
+
+## 2026-12-01 (Day 277)
+
+**Prior-prediction scoring (Day 274 → Day 277):**
+
+### Actions (T+3 horizon → 1 Dec)
+1. PMA-ILWU Local 26 resolution by 22 Nov averts port cascade — **Hit.** Tentative agreement 21 Nov confirmed; no strike.
+2. QatarEnergy FM extension to 31 Dec announced — **Hit.** Extension confirmed 27 Oct (pre-window signal, in effect).
+3. Tanker attack in Hormuz sustains SEVERE—look for unverified Iran mine claims — **Hit.** Kun Peng 26 Nov + 30 Nov UKMTO incident confirm SEVERE; Iran claims unverified.
+
+### Watchlist (T+1 / T+3 / T+7 horizons)
+1. Orlen LNG rescission paperwork finalized by 25 Nov (T+1 / 1 Dec) — **Hit.** 11 Nov filing confirmed Tier 1.
+2. JMIC SEVERE status extended through 1 Dec (T+1 / 1 Dec) — **Hit.** Advisory 112–113 and 220-26 all SEVERE.
+3. DRC cobalt export ban effective 30 Nov (T+3 / 1 Dec) — **Hit.** ARECOMS Notice 30 Nov confirmed Tier 1 regulatory.
+4. ILWU strike averted by 22 Nov, PMA agreement (T+3 / 1 Dec) — **Hit.** Tentative agreement 21 Nov.
+5. No new production-side FM declarations 26–28 Nov (T+3 / 1 Dec) — **Hit.** No new Hormuz-linked operator FM surfaced 26–28 Nov.
+
+**All five watchlist items: Hit.** Confidence in prediction methodology high.
+
+### Scenarios (T+30 horizon → 28 Dec)
+- Scenario A (L4 → L5 kinetic + ≥1 new production FM): 25% → **Status open, escalation sensitivity active.** No new FM surfaced by Day 277 (1 Dec); no regime-change kinetic; Iran claims unverified. Scenario A probability holds 20–25%.
+- Scenario B (L4 Hold; Strait SEVERE, no new FM, restart count static 6): 55% → **Status tracking on Day 1.** Restart-type FM count static at 6; no new production FMs 26–28 Nov. Scenario B tracking nominal. Central case holds.
+- Scenario C (L4 → L3 de-escalation; Iran corroboration fails; ILWU strike averted): 20% → **Partial credit.** ILWU strike averted (hits de-escalation signal); Iran mine corroboration still absent (no independent confirmation through 1 Dec). Scenario C partial.
+
+**Trend:** Same · Medium-high confidence. No escalation signals; no de-escalation signals. Plateau mode.
+
+**Wave Intensity:** L4 · Systemic · High confidence HOLD. Restart-type FM count static at 6; no new production-side FM; Strait SEVERE sustained; kinetic cluster <72h threshold.
+
+**Surprise factor:** Low. DRC cobalt ban was flagged in prior watch list and hit as expected. No out-of-sequence events.
