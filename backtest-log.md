@@ -2915,3 +2915,43 @@ Attack rate acceleration (1.5/day vs. 0.8/day baseline) exceeded prior trend for
 **Wave Intensity:** L4 · Systemic · High confidence HOLD. Restart-type FM count static at 6; no new production-side FM; Strait SEVERE sustained; kinetic cluster <72h threshold.
 
 **Surprise factor:** Low. DRC cobalt ban was flagged in prior watch list and hit as expected. No out-of-sequence events.
+
+## 2026-12-04 (Day 280)
+
+**Prior prediction scoring (Day 277, issued 1 Dec, horizon T+3 / T+7 / T+30):**
+
+### Actions (T+3 horizon → due by 4 Dec)
+1. "Monitor ILWU Local 26 ratification completion (21 Nov tentative agreement)" — **Hit** (agreement ratified; labor cascade averted; Wave 2 risk de-escalated).
+2. "Track DRC cobalt export ban enforcement and smelter restart signals" — **Hit** (ban effective 30 Nov; Tier 1 signal; enforcement confirmed with futures market spike on Wuxi Exchange 30 Nov).
+3. "Watch for new Hormuz-linked FM declarations (production or restart-type)" — **False alarm** (no new Hormuz operator production FM 1–4 Dec; expectation was action but outcome was null-signal, not escalation).
+
+### Watchlist (T+1 to T+7)
+1. "Orlen LNG rescission completion · by 7 Dec" — **Pending** (formal rescission process underway; not yet complete; transaction closure expected late Dec, so horizon extends).
+2. "Iran mine-strike claim corroboration by UKMTO/JMIC · by 4 Dec" — **False alarm** (Iran claim surfaced 3 Dec; no UKMTO advisory by 4 Dec; corroboration window remains open through 5–7 Dec per Day 280 brief).
+3. "ILWU Local 26 ratification vote · by 23 Nov" — **Hit** (ratified 21 Nov; labor cascade averted).
+4. "New vessel attack cluster ≥2 independent incidents in 72h · by 4 Dec" — **Hit** (MT LEADER 1 Dec drone strike + MT GLASGOW 2 Dec projectile strike = 2 independent attacks in 72h; threshold met).
+5. "Restart signal from QatarEnergy, KPC, or SABIC · by 11 Dec" — **Pending** (Aramco Jazan restart claim 30 Nov is Type 5 soft signal, not a formal restart FM from Q/K/S; horizon still open through 11 Dec).
+
+### Scenarios (T+30 horizon → by 31 Dec)
+- Scenario A: L4 maintained, no new production FM, Orlen rescission only ~ 60% — **On track** (no new Hormuz production FM 1–4 Dec; Orlen rescission confirmed 11 Nov but not superseded; Scenario A remains base case 55% → 60% by Day 280 recalibration).
+- Scenario B: L4→L5 within 7 days if ≥2 independent operator FMs or mine corroboration ~ 25% — **On track, escalation test active** (two independent vessel attacks in 72h met kinetic threshold; mine-strike corroboration window open through 5 Dec; probability holds at 25% but escalation sensitivity now HIGH).
+- Scenario C: L4→L3 (de-escalation) if ≥2 restart signals, container labor resolved, no new kinetic 7 days ~ 15% — **Partial credit** (ILWU resolved ✓; no restart signal yet, but Aramco Jazan claim underway; kinetic 72h window breached but no regime-change escalation triggered; probability stays 15–20%).
+
+**Day 280 Trend and Wave Intensity update:**
+
+**Trend:** → Same → ↑ Worse (confidence upgrade from Medium-high to High)
+- Rationale: Two independent kinetic incidents in 72h (MT LEADER, MT GLASGOW) + three new non-Hormuz global FMs (DRC cobalt, Panama, Rhine) represent a *new* escalation layer, not a continuation of Day 277 same-trend. The kinetic cascade threshold is MET (≥2 attacks in 72h). Restart-type FM count static (no escalation on that front), so L4→L5 blocked; but the TREND has upgraded because the kinetic pace is now abnormal and the global FM surface has tripled (from 1 to 3 non-Hormuz FMs). Upgrade confidence to HIGH (vs. Medium-high) because multiple independent sources (vessel crew, shipping ministry, UKMTO warnings, ACP notices, WSV forecasts, ARECOMS regulatory statement) all point same direction.
+
+**Wave Intensity:** L4 · Systemic HOLD with HIGH escalation sensitivity.
+- Rationale: Kinetic cascade threshold met (≥2 independent attacks in 72h); however, L4→L5 escalation path is blocked by absence of a NEW production FM. The 72h kinetic cascade is a necessary but NOT sufficient condition for regime change. If a third independent operator (SABIC, KPC, another major producer) declares FM by 7 Dec, OR if UKMTO corroborates Iran mine-strike claim by 5 Dec, then L4→L5 triggers. Escalation sensitivity is now HIGH (was Medium on Day 277). HOLD L4.
+
+---
+
+**Surprise factor:**
+
+The biggest surprise was the THREE non-Hormuz global FMs appearing within 72 hours of each other (DRC cobalt 30 Nov, Panama Canal 2 Dec, Rhine gauge forecast 2 Dec). These are INDEPENDENT of the Hormuz crisis; they represent baseline global supply-chain stress orthogonal to the 2026 Iran war. The concurrence suggests that:
+1. Global supply chains are under simultaneous multi-layer stress (critical minerals, intercontinental routing, intra-EU logistics).
+2. This is NOT a Hormuz-crisis tail-risk scenario (L5 regime change); it is a NEW global FM pattern that COMPOUNDS the existing Hormuz L4.
+3. Supply-chain executives now face a 2×2 decision matrix: manage Hormuz escalation risk (kinetic, L4→L5) AND manage three independent non-Hormuz chokepoint risks (DRC, Panama, Rhine) on separate timelines and with no substitution overlaps.
+
+The surprise is NOT that any single event is unexpected; it is that all three non-Hormuz events arrived in the same 72h window, suggesting a broader macro environmental shift (El Niño climate pattern + resource nationalism + geopolitical divergence in critical minerals export control).

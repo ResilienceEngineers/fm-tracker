@@ -2752,3 +2752,53 @@ None — all prior hypotheses remain Open.
 
 ### Resolutions for hypotheses from prior runs
 None. No prior-run hypotheses reached their stop-out dates by 1 Dec 2026.
+
+## 2026-12-04 (Day 280) · Hypothesis Delta
+
+### New hypotheses for this run
+
+**H-NNN-001 · Created 2026-12-04 (Day 280) · Stop-out 2026-12-11 (Day 287)**
+
+**Hypothesis:** The 72h kinetic cascade (MT LEADER 1 Dec, MT GLASGOW 2 Dec) is a tactical probe by Iran/Houthi, not a strategic escalation toward regime-change L5. Escalation will not trigger unless a formal UKMTO mine-strike warning (CZIB number) is issued by 7 Dec, indicating a shift from sporadic attacks to systematic mine-laying (blockade signature). If no UKMTO warning by 7 Dec, the tanker attacks decline to baseline sporadic rate by 11 Dec, and L4 HOLDS through 2026 Q4.
+
+**Discriminating observable:** UKMTO formally issues a mine-strike warning (CZIB number, e.g., CZIB-2026-R12 or higher) by 5 Dec 2026. If issued: escalation path confirmed (Scenario B 25% → 40%). If not issued by 7 Dec: escalation path blocked (Scenario A 55% → 65%).
+
+**Prior probability:** 0.35 (mine-strike corroboration is higher than base-case odds because Iran has made explicit claims on 3 Dec; UKMTO response probability is elevated).
+
+**Status:** Open (decision point 5–7 Dec).
+
+---
+
+**H-NNN-002 · Created 2026-12-04 (Day 280) · Stop-out 2026-12-07 (Day 283)**
+
+**Hypothesis:** Aramco's "within days" restart claim for Jazan refinery (CEO statement 30 Nov post-26 Nov strike) will NOT be independently verified by 7 Dec. Historical precedent (Ras Tanura 8–11 days) will hold, and actual Jazan restart will occur 7–10 Dec, invalidating the "within days" claim as aspirational guidance. If unverified by 7 Dec, it weakens CEO credibility on restart forecasting and raises restart-timeline risk for all Hormuz operators (KPC, EGA, SABIC) that depend on similar local-sourcing assumptions.
+
+**Discriminating observable:** Platts crude flow data shows Jazan 400 kbpd (or greater) crude exports lifted by 5 Dec, OR Aramco customer spot bookings confirm loading at Jazan by 5 Dec. If either source confirms restart by 5 Dec: hypothesis MISS (early restart validated). If neither source confirms by 7 Dec: hypothesis HIT (claim unverified, 8–11 day baseline likely).
+
+**Prior probability:** 0.60 (Aramco's March Ras Tanura restart took 8–11 days despite "limited damage" claim; Jazan is more complex; "within days" is optimistic).
+
+**Status:** Open (decision point 7 Dec).
+
+---
+
+**H-NNN-003 · Created 2026-12-04 (Day 280) · Stop-out 2026-12-10 (Day 286)**
+
+**Hypothesis:** DRC cobalt export ban will NOT be lifted by 15 Dec 2026. The ban will persist through 31 Dec at minimum, forcing Chinese battery cathode-material makers to begin LFP (lithium iron phosphate) chemistry requalification, which will compress EV OEM capex and defer 2027 demand by 60–90 days. This hypothesis predicts that the DRC ban is a resource-nationalist policy shift (not a temporary price-defense mechanism), and similar export suspensions (Angola lithium, Zambia copper) will emerge by Q1 2027.
+
+**Discriminating observable:** (a) DRC ARECOMS announces ban suspension OR (b) DRC ARECOMS re-activates quota system (announcement by 15 Dec); (c) if neither announced by 15 Dec, check Chinese EV OEM capex guidance (30+ company announcements mid-December); if >50% of announced capex guidance for 2027 cites cobalt supply uncertainty, hypothesis is HIT (policy shift confirmed).
+
+**Prior probability:** 0.70 (DRC has shown resource-nationalist behavior since 2021; Chinese inventory runway is 3–6 months; policy leverage is high through December).
+
+**Status:** Open (decision point 15 Dec).
+
+---
+
+**H-NNN-004 · Created 2026-12-04 (Day 280) · Stop-out 2026-12-06 (Day 282)**
+
+**Hypothesis:** Rhine low-water threshold breach (Kaub gauge <80 cm) WILL occur on 6 Dec per WSV forecast, triggering barge load-halving and cascading to chemical feedstock delays (BASF, Covestro, INEOS Cologne) of 5–10 days. The cascade will compound the naphtha shortage (Sadara Jubail offline) and force EU chemical prices up 15–20% by 15 Dec, visible in polymer-resin index by 10 Dec.
+
+**Discriminating observable:** (a) Rhine Kaub gauge falls below 80 cm by 6 Dec 06:00 UTC; (b) ICIS or Argus Media reports barge-freight premium spike (truck vs. barge spread widening) by 7 Dec; (c) ChemAnalyst or Plastics Index publishes polymer-resin price spike (15–20% week-over-week) by 10 Dec.
+
+**Prior probability:** 0.75 (WSV forecast is authoritative; El Niño climate pattern is strong; historical precedent shows Rhine drops below GlW in Nov–Dec cycles).
+
+**Status:** Open (decision point 6–10 Dec).

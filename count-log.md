@@ -951,3 +951,20 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - `2026-12-01` · UKMTO · Strait of Hormuz attack · WT · source: UKMTO Warning 220-26 (24 Nov)
 - `2026-11-30` · DRC (ARECOMS) · Cobalt export · WT · source: ARECOMS Notice 2026/004 (30 Nov)
 
+
+## 4 Dec · 05:52 UTC · Day 280
+
+**Count:** 337 → 342 (+5)
+
+
+**Events added (with provenance):**
+- `2026-12-02` · MT LEADER · Crude oil / Strait of Hormuz · WT · source: India Ministry of Shipping · 1 Dec
+- `2026-12-02` · MT GLASGOW · LNG / Strait of Hormuz shipping · WT · source: India Ministry of Shipping · 2 Dec
+- `2026-12-03` · Iran IRGC Navy · Strait of Hormuz / Naval mine strike · WT · source: IRGC statement · 3 Dec
+- `2026-12-02` · Panama Canal Authority · Container / LNG shipping · WT · source: ACP Advisory to Shipping · 2 Dec
+- `2026-12-02` · German Waterways Authority (WSV) · Rhine barge logistics / low water · WT · source: WSV gauge forecasts via Platts (S&P Global Energy) · 2 Dec
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-11-30 · DRC (ARECOMS) · Cobalt / global export ban → duplicates existing `2026-11-30 · DRC (ARECOMS) · Cobalt export`
+
