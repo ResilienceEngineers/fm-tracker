@@ -968,3 +968,25 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 **Near-duplicates not counted (§5c — same incident already in ledger):**
 - 2026-11-30 · DRC (ARECOMS) · Cobalt / global export ban → duplicates existing `2026-11-30 · DRC (ARECOMS) · Cobalt export`
 
+
+## 7 Dec · 02:28 UTC · Day 283
+
+**Count:** 342 → 344 (+2)
+
+
+**Events added (with provenance):**
+- `2026-12-05` · Iran IRGC Navy · Strait of Hormuz shipping / tanker attacks · WT · source: UKMTO Warning 2026-12-05 / Al Jazeera 5 Dec
+- `2026-12-06` · Iran Army · Strait of Hormuz shipping / mine-strike claims · WT · source: Iranian state media / Manila Times 7 Dec
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-04 · NGPL · Natural gas pipeline — REJECTED: invalid indicator_class: 'Segment 8 Permian Zone) effective 4 Dec through 31 Dec. Combined with ongoing CS 167 FM' (must be one of ['Analyst', 'Carrier-advisory', 'FM', 'Geopolitical', 'Industry', 'Insurance', 'NAVTEX', 'NOTAM', 'Regulatory', 'Reserve', 'Restart', 'Sanction'])
+- 2026-12-06 · Transnet Port Terminals · Container shipping / 5 terminals — REJECTED: invalid indicator_class: 'Cape Town' (must be one of ['Analyst', 'Carrier-advisory', 'FM', 'Geopolitical', 'Industry', 'Insurance', 'NAVTEX', 'NOTAM', 'Regulatory', 'Reserve', 'Restart', 'Sanction'])
+- 2026-12-05 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-05 · Rhine waterway · River barge logistics — REJECTED: invalid indicator_class: 'bottoming at 50s–60s cm 10–12 Dec before recovery. No operator FM declared; barge carrying-capacity restrictions effective; river cruise lines canceling departures. BASF / Covestro / INEOS Cologne feedstock dependencies on naphtha barge supply.' (must be one of ['Analyst', 'Carrier-advisory', 'FM', 'Geopolitical', 'Industry', 'Insurance', 'NAVTEX', 'NOTAM', 'Regulatory', 'Reserve', 'Restart', 'Sanction'])
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-12-02 · Panama Canal Authority · Container / dry-bulk shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
+- 2026-11-30 · DRC cobalt export ban · Cobalt / global commodity export → duplicates existing `2026-11-30 · DRC (ARECOMS) · Cobalt export`
+

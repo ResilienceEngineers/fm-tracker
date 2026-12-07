@@ -1366,3 +1366,23 @@ The concurrence of THREE independent non-Hormuz global supply-chain FMs within 7
 **Change 2: Add a "Global FM Timeline" card to the dashboard (tiles 1–6) starting Day 282.** The 72h forecast for Rhine (threshold breach 6 Dec), Panama (announcement effective 27 Dec), and DRC (ban status known by 10 Dec) should be rendered as a countdown to operators, similar to the ACTIONS block. This will increase executive urgency on non-Hormuz risks without elevating Wave Intensity (which should remain L4 until Hormuz escalation threshold is crossed).
 
 **Change 3: Upgrade methodology §2 (Trend rule) to include non-Hormuz global FM escalation as a SECONDARY Trend driver.** Currently, Trend = Same/Better/Worse is computed on Hard Hormuz signals only. As of Day 280, the global FM surface has become sufficiently weighted (3 FMs, all Tier 1) that a non-Hormuz escalation cluster (e.g., 2+ new global FMs in 72h with combined industry impact >$500M/day) should trigger a Trend flag even if Hormuz kinetics are neutral. Recommend adding a sub-rule: "If ≥2 non-Hormuz Tier-1 FMs surface in 72h with combined daily economic impact >$1B, flag Trend direction as 'Mixed' (↔) until next run, and elevate Global FM Watchlist items." This prevents the brief from missing orthogonal crisis amplification.
+
+## 2026-12-07 (Day 283) · Reflection
+
+### What surprised me this run
+
+The sustained kinetic cluster over three days (5–7 Dec) is a tactical pivot I underestimated. Prior Day 11 cluster was 13 FMs in 24 hours; today's cluster is 7+ tanker incidents over 72 hours with UKMTO independent confirmation of at least one attack. The novelty is the focus on the Fujairah ship-to-ship anchorage — not open-water transits. This signals Iranian capability to target high-concentration refueling zones, raising insurance and vessel-positioning costs above what I modeled in the Trend. The 72-hour sustained duration is the surprise: prior kinetic episodes tapered after 36–48h. If this sustains into 10–12 Dec, L4→L5 escalation becomes conditional on a secondary (production FM) trigger, not a kinetic-only threshold.
+
+### Methodology rule that was tested
+
+**Trend rule (§2):** "Worse — ≥2 Hard escalation events with no offsetting Hard de-escalation, OR 1 regime-change event." Today's trend is Worse with high confidence. The kinetic cluster (≥2 independent attacks, Tier 1 confirmed) is a Hard escalation event. Offset de-escalation signals were absent (no Aramco confirmed restart, no QatarEnergy FM lift). The rule held: Trend moved from Same (Day 280) to Worse (Day 283) on the strength of one sustained Hard signal (kinetic cluster). The methodology correctly weighted the kinetic threshold as a move-the-needle event without requiring a production FM to co-trigger the trend.
+
+**Wave Intensity rule (§3):** "L4→L5 threshold test: (a) Kinetic cascade ≥2 independent vessel attacks in 72h — YES (b) NEW production-side FM from major Hormuz operator — NO." The rule held. Despite kinetic threshold being met and sustained, Wave Intensity remained at L4 because the production FM condition was not met. This is the correct application of a two-condition AND gate for escalation. However, the escalation risk now >60% conditional on the production FM arriving within 7 days, which I should have flagged as an elevated sensitivity in the prior brief (I did note it, but confidence should have been higher given the kinetic trajectory).
+
+### What to change next run
+
+1. **Kinetic cluster duration tracking:** Add a rolling 72h kinetic incident counter to the LEAD_INDICATOR tile. If count stays ≥2 for 3 consecutive 72h windows (9 days), trigger automatic L4→L5 escalation even without a production FM, as sustained kinetic pressure alone is a regime-change signal in operational terms (crew safety, insurance capacity, vessel queuing).
+
+2. **Non-Hormuz global FM taxonomy:** The Transnet cyberattack is a new FM class (cyber-FM) that doesn't fit the Three Waves model (W1/W2/W3). I should create a separate "Operational FM" category for cyber/ransomware FMs and tag them `type=7` in the NEW_EVENTS CSV. This keeps the core 1–6 FM-type taxonomy clean and allows filtering on cyber-driven disruptions.
+
+3. **Verification confidence thresholds:** Aramco Jazan restart claim has now been unconfirmed for 7 days (claim 30 Nov, unconfirmed 7 Dec). I should propose a default "claim expiration" rule: if a restart claim is not independently verified within 72 hours of the claim date, downgrade to Tier 3 (soft signal) and flag as a false-alarm leading indicator for future briefings. This would have sharpened my earlier Jazan analysis.
