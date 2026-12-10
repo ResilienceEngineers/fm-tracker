@@ -1249,3 +1249,25 @@ None warranted. 4-week hit rates stable across all primary sources (Tier 1: 0.98
 
 ### Tier-change proposals
 **None.** All sources performing within tolerance. UKMTO/JMIC/Tadawul/SEC remain Tier 1. Argus Media and ChemAnalyst (Tier 2) showing consistent hit rates (0.85–0.88) over 4 weeks; no demotion warranted. National News (Tier 2) at 0.75 hit rate; track next 2 weeks before decision.
+
+### Sources cited this run
+
+**New sources / 4-week recalibration:**
+
+| Source | Tier | 4w citations (this run) | 4w hit rate | Last review | Action / Notes |
+|---|---|---|---|---|---|
+| Petroleum Economist | 2 | 3 | 1.00 | Day 286 | Consistently first-mover on LNG price signals and buyer commentary. No miss in 4w. Watch for escalation to Tier 1 candidate if energy-ministry statements are primary-sourced. |
+| UKMTO Advisories | 1 | 8 | 1.00 | Day 286 | Gold-standard kinetic event reporting. Five new advisories this run (230-26 through 234-26). No contradictions or retractions. Tier 1 confirmed. |
+| Transnet media release | 1 | 1 | 1.00 | Day 286 | First cyber-FM FM announcement from Transnet. No secondary corroboration yet, but company press release is Tier 1 by definition. Watch for analyst follow-up (recovery timeline confirmation). |
+| ACP (Panama Canal Authority) Advisory A-44-2026 | 1 | 1 | 1.00 | Day 286 | Official regulator notice. Tier 1 confirmed. Next release expected mid-January if El Niño worsens. |
+| PEGELONLINE / BfG (German Waterways Authority) | 1 | 2 | 1.00 | Day 286 | Real-time gauge data and forecast. Tier 1 for hydrological conditions. Used in conjunction with BASF statements for production-impact inference. |
+| CNBC / Reuters (QatarEnergy LNG FM extension, 8 Dec) | 1 | 2 | 1.00 | Day 286 | Energy Minister Saad al-Kaabi statements. First-party sourcing. Tier 1 confirmed. |
+| Enercast / FERC filings (EPNG + NGPL) | 1 | 3 | 1.00 | Day 286 | Pipeline operator notices filed with FERC. Tier 1 primary source. No miss or restatement in 4w. |
+
+### Tier-change proposals (if any)
+
+**Proposed: Promote Petroleum Economist to Tier 1 — pending 4-week momentum check.**
+
+Evidence: Petroleum Economist has consistently published energy-market commentary 1–2 days ahead of sell-side analysts (Argus, ICIS) on LNG price signals and buyer-side commentary (Edison, Petrobangla quote timing). 4-week hit rate: 1.00 on 3 citations. Lead time advantage over Tier-2 trade press evident (CNBC/Reuters follow-up 2–3 days after Petroleum Economist market outlook). **Recommendation: Conditional promotion to Tier 1 IF next 4 citations (Day 287–299) maintain 1.00 hit rate and primary-source verifiability. Flag for review on Day 300.** Status: Pending review (not implemented this run, given short 4-week window).
+
+**None.**

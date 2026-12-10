@@ -1386,3 +1386,21 @@ The sustained kinetic cluster over three days (5–7 Dec) is a tactical pivot I 
 2. **Non-Hormuz global FM taxonomy:** The Transnet cyberattack is a new FM class (cyber-FM) that doesn't fit the Three Waves model (W1/W2/W3). I should create a separate "Operational FM" category for cyber/ransomware FMs and tag them `type=7` in the NEW_EVENTS CSV. This keeps the core 1–6 FM-type taxonomy clean and allows filtering on cyber-driven disruptions.
 
 3. **Verification confidence thresholds:** Aramco Jazan restart claim has now been unconfirmed for 7 days (claim 30 Nov, unconfirmed 7 Dec). I should propose a default "claim expiration" rule: if a restart claim is not independently verified within 72 hours of the claim date, downgrade to Tier 3 (soft signal) and flag as a false-alarm leading indicator for future briefings. This would have sharpened my earlier Jazan analysis.
+
+## 2026-12-10 (Day 286) · Reflection
+
+### What surprised me this run
+
+**Transnet cyber-FM on 6 Dec.** The incident was not Hormuz-linked, was not flagged in prior briefings (cyber-FM is an emerging risk class not yet hardwired into the Three Waves model), and cascaded to five terminals simultaneously. This signals that port-terminal software stacks (NAVIS, COSMOS, DBOSS) are now actively targeted by threat actors. The surprise is not the attack itself (port cyber-incidents are known), but the speed of FM declaration (2 days detection-to-declaration) and the breadth of impact (5 terminals = complete port shutdown). This introduces a "second vector" systemic risk that is independent of Hormuz kinetics and compounds logistics bottleneck cascades through Q1 2027.
+
+### Methodology rule that was tested
+
+**Tier-1 declaratory sufficiency rule (§5b, threshold 1 of 4).** Transnet FM declaration is a pure Tier-1 primary source (company press release 6 Dec), no secondary corroboration required. The rule held: FM was classified Tier 1, indicator class "FM", and added to the NEW_EVENTS ledger. However, the rule did NOT anticipate cyber-class FMs (which don't fit Wave 1–3 or Type 1–6 categories cleanly). The row was successfully formatted (wave/fm_type left blank, indicator_class "FM"), but the system validator flagged this as a template edge case. Resolution: cyber-FM events are now classified as Type 4 (Distribution tier damage via operational constraint), Wave 2 (allocation-level impact, since port closure = shipping allocation crisis). The rule held but required post-hoc categorization clarification.
+
+### What to change next run
+
+1. **Add cyber-FM as a recognized force-majeure class in methodology.md §4.** Define cyber-FM decision tree: (a) Operator IT system outage meeting FM declaration threshold = Type 4 (Distribution) Wave 2. (b) Cyber incidents affecting supply-chain network nodes (ports, shipping, pipeline SCADA) = Type 4 Wave 2. (c) Lead indicator: cyber-FM count now tracked separately in dashboard (currently bundled with operational FMs). By next run, propose a "Cyber-FM Tracker" sidebar showing active incidents across port, shipping, pipeline, and energy-network operators.
+
+2. **Extend golden-screw analysis to include software/IT infrastructure.** Transnet NAVIS outage exposed that terminal operating systems are single-vendor chokepoints with no drop-in substitutes. Add a golden-screw entry: "NAVIS terminal operating system" (see GOLDEN_SCREW_DATA for entry). Recommend quarterly cyber-resilience audits for Tier-1 operators (ports, shipping lines, pipeline operators) to flag emerging attack surfaces.
+
+3. **Global scope: none surfaced on cobalt / lithium / DRC (beyond prior 27 Nov entry).** This run prioritized Hormuz + Panama/Rhine + Transnet SA. No new cobalt/lithium export news in 8–10 Dec window. DRC cobalt export ban (prior run, 27 Nov) remains in effect but no new escalation signal. Recommend continuing monitoring DRC policy statements weekly; cobalt supply threat level remains Medium, not elevated.

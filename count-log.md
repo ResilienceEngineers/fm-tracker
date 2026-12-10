@@ -990,3 +990,23 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - 2026-12-02 · Panama Canal Authority · Container / dry-bulk shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
 - 2026-11-30 · DRC cobalt export ban · Cobalt / global commodity export → duplicates existing `2026-11-30 · DRC (ARECOMS) · Cobalt export`
 
+
+## 10 Dec · 04:03 UTC · Day 286
+
+**Count:** 344 → 348 (+4)
+
+
+**Events added (with provenance):**
+- `2026-12-06` · Transnet Port Terminals · Container shipping / 5 terminals · W2T4 · source: Transnet media release 6 Dec
+- `2026-12-09` · El Paso Natural Gas (EPNG) · Natural gas pipeline · W1T1 · source: Enercast FERC filing 8 Dec 23:31 UTC
+- `2026-12-08` · Qatari LNG tanker · Shipping / LNG · WT · source: UKMTO / Qatar Foreign Ministry 8–9 Dec
+- `2026-12-06` · UKMTO · Shipping / multi-commodity · WT · source: JMIC Advisory Update 120 (6 Dec) + UKMTO advisories 230-26 through 234-26
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-08 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-12-02 · Panama Canal Authority · Container / Neopanamax shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
+

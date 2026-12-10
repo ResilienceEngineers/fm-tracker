@@ -2802,3 +2802,49 @@ None. No prior-run hypotheses reached their stop-out dates by 1 Dec 2026.
 **Prior probability:** 0.75 (WSV forecast is authoritative; El Niño climate pattern is strong; historical precedent shows Rhine drops below GlW in Nov–Dec cycles).
 
 **Status:** Open (decision point 6–10 Dec).
+
+## New hypotheses for this run
+
+### H-013 · Created 2026-12-10 (Day 286) · Stop-out 2026-12-24 (Day 300)
+
+**Hypothesis:** Aramco Jazan will not restart before 20 Dec 2026 (holiday season operational freeze + extended damage assessment).
+
+**Discriminating observable:** Aramco or IIR Energy announces firm restart target by 13 Dec. If target >20 Dec, hypothesis is HIT. If announcement by 13 Dec sets target ≤20 Dec, hypothesis is MISS.
+
+**Prior probability:** 0.70 (Jazan has had four restart-date misses in 2026; Saudi operational conservatism during year-end is historical pattern).
+
+**Status:** Open.
+
+### H-014 · Created 2026-12-10 (Day 286) · Stop-out 2026-12-20 (Day 292)
+
+**Hypothesis:** Strait of Hormuz kinetic incidents will escalate to regime-level closure (formal Iran statement or ≥3 UKMTO incident clusters in 72h) by 20 Dec 2026, triggering L4→L5 wave intensity.
+
+**Discriminating observable:** (a) Iran Foreign Ministry or IRGC Navy announces formal partial Strait closure (12-hr transits suspended, narrow corridor, NAVTEX width reduction <5 nm), OR (b) ≥3 independent UKMTO incident clusters (≥5 vessels each per 72h window) reported 10–20 Dec. If either occurs, hypothesis HIT. If neither by 20 Dec, hypothesis MISS.
+
+**Prior probability:** 0.40 (kinetic cascade is sustained, but regime-change signal is higher bar than kinetic continuation; historical precedent: Iran escalations are episodic, not sustained).
+
+**Status:** Open.
+
+### H-015 · Created 2026-12-10 (Day 286) · Stop-out 2026-12-25 (Day 297)
+
+**Hypothesis:** Transnet Port Terminals recovery timeline will exceed 7 days (lifting FM after 10+ days offline), triggering container-shipping reroute cascade to South Africa and Far East ports.
+
+**Discriminating observable:** Transnet announces full recovery and FM lift date. If lift occurs >10 days after 6 Dec FM (i.e., after 16 Dec), hypothesis HIT. If lift occurs ≤10 days (by 16 Dec), hypothesis MISS.
+
+**Prior probability:** 0.60 (cyber-incident recovery timelines are historically 7–14 days for port TOS; five-terminal simultaneous outage extends recovery due to systems cascade management and customer interface complexity).
+
+**Status:** Open.
+
+### H-016 · Created 2026-12-10 (Day 286) · Stop-out 2027-01-15 (Day 323)
+
+**Hypothesis:** Rhine river low-water crisis will trigger BASF or Covestro production-side FM by 15 Jan 2027 if Kaub gauge stays <50 cm for >14 consecutive days through 31 Dec.
+
+**Discriminating observable:** (a) BASF or Covestro issues FM declaration citing Rhine logistics constraint, OR (b) Kaub gauge recovery to >70 cm by 15 Jan (recovery breaks this hypothesis). If FM declared before gauge recovery, hypothesis HIT. If gauge recovers >70 cm by 15 Jan without FM, hypothesis MISS.
+
+**Prior probability:** 0.55 (2018 precedent: low-water crisis led to BASF production curtailment by Day 32 of <70 cm gauge level; current 68 cm low is at all-time record, suggesting higher production stress).
+
+**Status:** Open.
+
+## Resolutions for prior hypotheses
+
+None expired this run.

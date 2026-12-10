@@ -2990,3 +2990,43 @@ The surprise is NOT that any single event is unexpected; it is that all three no
 **False alarms:** 0
 
 **Brier score (scenarios T+30 horizon 7 January 2027):** Pending outcome data; bifurcation risk (Scenario A vs B) now equally weighted at 60% and 25% respectively (up from prior 55%/20% split due to sustained kinetic cluster).
+
+## 2026-12-10 (Day 286)
+
+### Prior-run predictions (Day 283, due by Day 286)
+
+**Action 1: Verify Aramco Jazan "within days" restart claim via secondary source within 48h** — **PENDING.** Search window 8–10 Dec recovered no fresh "within days" claim; prior most recent verifiable restart target was 30 Aug (failed). Historical baseline 8–11 days (Ras Tanura March 2026). By Day 289 (13 Dec), if no announcement, declare MISS.
+
+**Action 2: Alert EU chemical/aviation buyers to Rhine low-water impact** — **PENDING.** Rhine Kaub gauge is now 68 cm (all-time low 9 Dec), 10 cm below GlW threshold. BASF and Covestro both engaged in contingency logistics (low-draft barges, truck/rail diversion). Soft-signal distribution only; no buyer-side FM declaration yet.
+
+**Action 3: Monitor NGPL CS 167+168 cascade impact on power-generation and cracker feedstock** — **CONFIRMED + ESCALATION.** NGPL cascades now include new EPNG Plains Station FM (9 Dec). Combined capacity loss >1 Bcf/d active. Power-generation dispatch under stress; winter peak demand (Dec–Feb) will test grid margins. Flag: US natural gas system is now a multi-point failure risk (not single-pipeline FM).
+
+### Watchlist resolutions (Day 283 → Day 286)
+
+**WL 1: UKMTO vessel incident count >3 in 72h sustained through 10 Dec** — **HIT.** At least 5 UKMTO incidents (advisories 230-26 through 234-26) in 5–10 Dec window. LNG carrier fire uncontained 8 Dec. Cascade sustained 72h+.
+
+**WL 2: Aramco Jazan restart claim unverified by 10 Dec** — **PENDING.** No fresh "within days" claim recovered Day 8–10. Historical baseline (8–11 days) would suggest announcement by 13 Dec at latest; if no signal by then, forecast is MISS.
+
+**WL 3: Rhine Kaub gauge breach <77cm GlW by 10 Dec** — **HIT.** Kaub now 68 cm (9 Dec), 10 cm below GlW. Barge load factors 20–40%.
+
+**WL 4: Panama Canal 49ft draft effective 27 Dec; Q1 2027 slot availability cut** — **HIT.** Draft reduction announced 2 Dec, effective 27 Dec. ACP considering further cuts to 32 slots Jan–Feb 2027.
+
+**WL 5: Transnet SA container terminals remain offline >7 days post-FM** — **PENDING.** FM declared 6 Dec; as of Day 286 (10 Dec) = 4 days. Recovery timeline unknown. If >5 days offline (recovery window >15 Dec), cascade risk to EA/Asia routes high.
+
+### Today's trend and wave intensity
+
+**Trend: Same→Worse boundary (escalation path remains open).** Kinetic cascade sustained 72h+ (YES). Restart FM count static (NO new declaration). No regime-change signal yet (Iran Strait closure, third major operator FM). Trend: shift from "Same" to "Worse" favored if escalation trigger appears by 13 Dec.
+
+**Wave Intensity: L4 HOLD with 70%+ escalation sensitivity.** Kinetic cascade threshold crossed and sustained. No new operator FM blocks L5. Escalation gate opens if (a) third independent operator FM declared by 13 Dec, OR (b) JMIC threat level moves to CRITICAL, OR (c) Iran announces formal Strait closure.
+
+### Scenarios (T+30 baseline updated)
+
+- **Scenario A (55%)** — BASELINE UNCHANGED. L4 hold through January. Kinetic sustained 1–2 strikes/72h. No new operator FM. Backlog 150–200 vessels. Spot LNG >$14/MMBtu. TTF 90–110 EUR/MWh. Cracker utilization 85–90%.
+- **Scenario B (35%)** — ESCALATION PATH ACTIVE. L4→L5 by 13 Dec if trigger appears. Third operator FM OR Strait closure statement. Spot LNG >$18/MMBtu. Cascading Wave 3 FMs.
+- **Scenario C (10%)** — UNCHANGED. De-escalation and Strait reopening by 10 Jan (wildcard, low probability; requires US-Iran alignment).
+
+### Surprise factor
+
+**High:** Transnet cyberattack FM on 6 Dec was not forecasted in prior brief. This introduces a new risk class (port-operations cyber-FM) that cascades independent of Hormuz crisis. Cyber-FM severity depends on recovery timeline; if >7 days, port backlog cascades to EA/Asia. This is a "second vector" surprise that elevates overall systemic risk beyond kinetic-only analysis.
+
+**Medium:** Aramco Jazan restart claim unverified by 10 Dec (vs. 8–11 day baseline) suggests extended downtime or reprioritization. If by 13 Dec no announcement, credibility downgrade is warranted and restart expectations reset to 90+ days (regime shift in Aramco forward guidance).
