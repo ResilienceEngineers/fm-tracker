@@ -1010,3 +1010,19 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 **Near-duplicates not counted (§5c — same incident already in ledger):**
 - 2026-12-02 · Panama Canal Authority · Container / Neopanamax shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
 
+
+## 13 Dec · 08:31 UTC · Day 289
+
+**Count:** 348 → 352 (+4)
+
+
+**Events added (with provenance):**
+- `2026-12-13` · Iran IRGC Navy · Strait of Hormuz shipping · WT · source: Mehr News / IRGC statement 13 Dec
+- `2026-12-12` · UKMTO · Strait of Hormuz shipping · WT · source: UKMTO Warning 234-26 (12 Dec)
+- `2026-12-04` · Panama Canal Authority · Container / dry-bulk shipping · WT · source: ACP Advisory A-44-2026 (4 Dec)
+- `2026-12-03` · Foxconn · Electronics / semiconductor assembly · WT · source: PartFinder supply-chain intelligence (3 Dec)
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-09 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+

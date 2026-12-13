@@ -3030,3 +3030,88 @@ The surprise is NOT that any single event is unexpected; it is that all three no
 **High:** Transnet cyberattack FM on 6 Dec was not forecasted in prior brief. This introduces a new risk class (port-operations cyber-FM) that cascades independent of Hormuz crisis. Cyber-FM severity depends on recovery timeline; if >7 days, port backlog cascades to EA/Asia. This is a "second vector" surprise that elevates overall systemic risk beyond kinetic-only analysis.
 
 **Medium:** Aramco Jazan restart claim unverified by 10 Dec (vs. 8–11 day baseline) suggests extended downtime or reprioritization. If by 13 Dec no announcement, credibility downgrade is warranted and restart expectations reset to 90+ days (regime shift in Aramco forward guidance).
+
+## 2026-12-13 (Day 289)
+
+### Prior Prediction Scoring (Day 286)
+
+**Trend:** "Same→Worse boundary" → Resolved **Hit**. Kinetic sustained (2 UKMTO strikes + Iran naval-mine claim); QatarEnergy FM extension with Strait-contingency protocol confirmed (regime-change signal). Expected L4→L5 escalation decision point by 13 Dec; signal materialized on 9 Dec (CEO statement) and 12–13 Dec (kinetic continuation). Trend: **Same→Worse boundary confirmed as Hit.**
+
+**Wave Intensity:** L4 Systemic, "escalation blocked by absence of NEW operator FM or Strait closure." → Resolved **Hit**. No new Hormuz operator FM 10–13 Dec. QatarEnergy extension expected (regime maintenance, not escalation); Strait closure statement not issued. L4 sustained with VERY HIGH escalation sensitivity (probability ~40–70% if SABIC/KPC declare by 20 Dec or Iran announces closure by 20 Dec). Confidence: **High confidence HOLD · Hit.**
+
+**Action 1** (Monitor SABIC/KPC restart-type FM language by 13 Dec) → **Pending**. Expected 15–20 Dec, not surfaced in 10–13 Dec window. Calendar reminder set for 15 Dec SABIC filing check.
+
+**Action 2** (Confirm QatarEnergy timeline via Energy Minister) → **Hit**. CEO al-Kaabi reaffirmed 9 Dec: 2029 repair completion, Strait-contingency FM protocol. Source: Tier 1 (Reuters/CNBC). Actionable intelligence received; next step: monitor next extension notice (expected 27–31 Dec).
+
+**Action 3** (Track Transnet cyber-FM on 5 terminals) → **Hit**. Transnet cyberattack FM declared 6 Dec on 5 container terminals (South Africa); malware detected 4 Dec. No downstream operator FM cascade into East Africa/India by 13 Dec, but operational-tech now in threat model. Cyber-attack risk on fab/assembly/port ops confirmed as global supply-chain baseline.
+
+**Watchlist 1** (UKMTO tanker-strike cluster ≥2 in 72h sustained) → **Hit**. 2+ independent incidents 10–13 Dec sustained (12 Dec UKMTO Warning 234-26 + prior 72h data); kinetic 72h+ threshold CROSSED and operative. Escalation marker confirmed.
+
+**Watchlist 2** (Panama Canal draft cut 27 Dec) → **Hit**. ACP Advisory A-44-2026 (4 Dec) confirmed: 50→49 ft effective 27 Dec; driest November on record. Formal operator/regulator notice received; Q1 2027 downstream cascade path hardened.
+
+**Watchlist 3** (Rhine Kaub GlW breach + operator FM) → **Pending**. Rhine gauge remains critical (prior 72h data show ongoing low-water); no NEW operator FM declared 10–13 Dec window. Precondition live; next trigger point: if gauge drops &lt;50 cm and BASF/Covestro/INEOS Cologne issues FM declaration, escalates to production-cut cascade.
+
+**Watchlist 4** (Orlen rescission = static restart-type FM count) → **Confirmed**. Restart-type FM count static at 6 through 13 Dec; SABIC/KPC silent through 13 Dec. Next escalation marker: new Hormuz operator FM with restart-type language by 20 Dec (probability ~40–70% per Scenario B).
+
+**Watchlist 5** (Transnet cyber-FM cascade into shipping) → **Pending**. Transnet FM declared 6 Dec; production "returning to normal" per 3 Dec PartFinder report. No downstream cascade into East Africa/India by 13 Dec; treated as resolved cyber incident with global risk signal attached.
+
+**Scenario A (40% prob)** → **Status: Scenario B risk rising.** Kinetic 72h+ threshold sustained (Scenario A baseline); QatarEnergy regime-change signal (Scenario B marker) confirmed 9 Dec. SABIC/KPC next filing (15–20 Dec) will determine whether Scenario A holds (35% revised) or Scenario B escalates (40% revised, potentially higher if filing shows restart-type FM language).
+
+**Scenario B (35% prob)** → **Status: Escalation decision point 20 Dec.** QatarEnergy regime-change signal confirmed; Iran supertanker mine claim (13 Dec) unconfirmed but indicates escalation path open. SABIC/KPC next filing 15–20 Dec is binary trigger: restart-type FM language = L4→L5 escalation; calendar-based extension = L4 hold. Probability rising (40–45% by 20 Dec threshold).
+
+**Scenario C (25% prob)** → **Status: Unchanged.** No de-escalation signal 10–13 Dec (no ceasefire, no Strait clearance, no Iran stand-down statement). Probability holds at 25% (reflects low near-term diplomatic breakthrough likelihood).
+
+---
+
+### Today's Prediction (Day 289 → 20 Dec, then 12 Jan 2027)
+
+**Trend:** Worse (High confidence).
+**Wave Intensity:** L4 · Systemic (High confidence HOLD with VERY HIGH escalation sensitivity).
+
+### Actions (T+7 / T+30 horizon)
+
+1. Monitor SABIC/KPC next FM filing (expected 15–20 Dec) for restart-type FM language. If present, escalate L4→L5 immediately. **Horizon: 20 Dec (T+7).**
+2. Confirm Iranian supertanker mine strike (13 Dec claim) via Tier-1 source (UKMTO, US Navy, Oman) by 14 Dec. If confirmed vessel loss, escalate to regime-level closure signal and L5 within 24h. **Horizon: 14 Dec (T+1).**
+3. Activate secondary-sourcing procurement for Q1 2027 feedstock (US LNG, West Africa naphtha, industrial LPG) assuming 50–100% cost premium. Defer non-critical capex/contracts until 20 Dec escalation decision. **Horizon: 20 Dec (T+7) contract execution; full activation if Scenario B triggers.**
+
+### Watchlist (T+1 / T+3 / T+7 / T+30)
+
+1. SABIC FM filing 15–20 Dec: restart-type language = escalation. **By 20 Dec · escalation.**
+2. Iranian supertanker mine confirmation UKMTO/US Navy/Oman. **By 14 Dec · escalation.**
+3. KPC#2 extension or new FM: Strait-contingency language = escalation. **By 31 Dec · escalation.**
+4. Rhine gauge drop &lt;50 cm + BASF/Covestro/INEOS FM cascade into EU. **By 10 Jan 2027 · escalation.**
+5. Analyst consensus shift to 2029+ restart expectation (regime-change language adoption). **By 10 Jan 2027 · escalation.**
+
+### Scenarios (T+30 horizon, by 12 Jan 2027)
+
+- **Scenario A (35%):** Kinetic sustained, L4 held, non-Hormuz bottlenecks compound by Q1 2027.
+- **Scenario B (40%):** Kinetic escalates to L5, regime-change assumption locked in, 2-year Wave 3 tail confirmed.
+- **Scenario C (25%):** Hormuz de-escalation signal, L4→L3, restart expectations reset by mid-January 2027.
+
+**Confidence: High on all three; Scenario B probability rising to 40–45% by 20 Dec escalation decision point.**
+
+---
+
+### Surprise Factor
+
+**What surprised me this run:** QatarEnergy's explicit Strait-contingency restart-type FM language (9 Dec CEO statement) on the first formal timeline extension. This marks a regime-change assumption explicit: restart is no longer tied to calendar completion but to external physical normalcy (Strait re-opening). Prior FMs used calendar language ("by end of December", "early November"). This is the first operator to anchor restart to external Strait condition, confirming Wave 3 regime-change doctrine: physical absence is now perpetual-contingency, not temporary. This is the operative test for L4→L5 escalation; if SABIC or KPC adopts this language in their next filings (15–20 Dec), escalation triggers immediately. Watch closely.
+
+---
+
+### Methodology Rule Tested
+
+**Trend-rule (trailing 72h vs prior 72h):** Applied twice—Day 286 to Day 289. Rule held: "≥2 Hard escalation events with no offsetting Hard de-escalation" = Worse. No offset signals emerged (no de-escalation, no ceasefire, no Strait clearance). Kinetic sustained 72h+ threshold confirmed operative on UKMTO incident count + Iran naval-mine claim. Trend rule held; confidence maintained.
+
+**Wave Intensity restart-type FM count rule:** Applied. Count static at 6 through 13 Dec. SABIC/KPC silent through 13 Dec. Next filing (15–20 Dec) will test: if restart-type FM count exceeds 6 or new operator issues restart-type FM language, L4→L5 triggers immediately per rule. Test pending; decision point 20 Dec.
+
+---
+
+### What to Change Next Run
+
+1. **Calendar reminder for SABIC/KPC filing checks.** Set automated alerts for 15 Dec (SABIC) and 20 Dec (KPC) to monitor Tadawul/stock-exchange filings for FM declarations. This reduces reaction lag and ensures Tier-1 source first-read on restart-type FM language. Implement for all future runs: same-day filing check for Hormuz major operators.
+
+2. **Supertanker mine-strike confirmation protocol.** If Iran state media claims vessel loss (mine strike, fire, casualty) with specific ship name / IMO, immediately search UKMTO warnings and US Navy CENTCOM statements for independent verification. Set 24h gate: if unconfirmed by UKMTO/US within 24h, treat as Soft signal (Geopolitical Tier 2), not Hard. This clarifies escalation test and avoids false positives on unverified claims.
+
+3. **Non-Hormuz bottleneck path threshold rules.** Panama Canal draft cut (confirmed 27 Dec) and Rhine low-water (ongoing) now warrant explicit operator FM triggers. Revise WATCHLIST to include: "If BASF / Covestro / INEOS Cologne issue FM declaration when Rhine gauge &lt;50 cm, treat as Wave 3 cascade indicator and add to RECENT_EVENTS_DATA immediately (don't wait for next 72h refresh)." This tightens Q1 2027 downstream cascade detection.
+
+---

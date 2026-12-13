@@ -1404,3 +1404,29 @@ The sustained kinetic cluster over three days (5–7 Dec) is a tactical pivot I 
 2. **Extend golden-screw analysis to include software/IT infrastructure.** Transnet NAVIS outage exposed that terminal operating systems are single-vendor chokepoints with no drop-in substitutes. Add a golden-screw entry: "NAVIS terminal operating system" (see GOLDEN_SCREW_DATA for entry). Recommend quarterly cyber-resilience audits for Tier-1 operators (ports, shipping lines, pipeline operators) to flag emerging attack surfaces.
 
 3. **Global scope: none surfaced on cobalt / lithium / DRC (beyond prior 27 Nov entry).** This run prioritized Hormuz + Panama/Rhine + Transnet SA. No new cobalt/lithium export news in 8–10 Dec window. DRC cobalt export ban (prior run, 27 Nov) remains in effect but no new escalation signal. Recommend continuing monitoring DRC policy statements weekly; cobalt supply threat level remains Medium, not elevated.
+
+## 2026-12-13 (Day 289) · Reflection
+
+### What surprised me this run
+
+
+QatarEnergy CEO explicitly tied LNG FM periodic extensions to Strait of Hormuz navigation conditions on 9 December
+. This is the first time a major Hormuz operator has anchored restart expectations to an external physical condition (Strait normalcy) rather than an internal calendar milestone. Prior FMs from SABIC, KPC, EGA used language like "by end of December" or "12-month rebuild"; they assumed restart on a fixed date once repair work completed. QatarEnergy's language ("extend periodically depending on what happens with regards to the Strait of Hormuz") is a regime-change signal: restart is now perpetually contingent, not temporally fixed. If SABIC or KPC adopts this language in filings due 15–20 Dec, L4→L5 escalation becomes automatic. This marks the transition from temporary disruption (Wave 1–2 behavior) to permanent structural change (Wave 3 regime lock). Watch closely through 20 Dec.
+
+### Methodology rule that was tested
+
+**Restart-type FM count threshold rule (L4→L5 escalation trigger).** The rule states: restart-type FM count >6 OR new operator adopts "even when Strait reopens" / "cannot estimate timeline" / "periodic extension depending on external condition" language = immediate L4→L5 escalation. QatarEnergy's 9 Dec statement established the template; it did not cross the count (count still 6 because QatarEnergy already in the count since 24 Mar 2026 initial FM). But it confirmed the language pattern. If SABIC or KPC#2 adopts this language by 20 Dec, count exceeds 6 and escalation fires. Rule held; test pending threshold crossing by 20 Dec.
+
+**Non-Hormuz bottleneck cascade path rule.** Panama Canal (27 Dec draft cut confirmed), Rhine low-water (ongoing), Intel Fab 28 (Q1 2027 disruption confirmed) now form a compound Wave 3 (physical absence) downstream cascade. Rule states: if Hormuz kinetic persists AND one of {Panama transits &lt;30/day, Rhine gauge &lt;50 cm, Intel server-CPU shortage} confirmed, then treat as Q1 2027 downstream cascade trigger. All three conditions confirmed as live by 13 Dec. Rule held; next test: downstream operator FM declarations (BASF, Covestro, Lyondell Basell) by mid-January 2027.
+
+### What to change next run
+
+1. **Same-day Tadawul / stock-exchange filing checks.** Implement automated alerts for SABIC (15 Dec expected), KPC (20 Dec expected), other Hormuz operators. Reduce reaction lag from 3-day cycle to same-day 8 AM UTC check. This tightens L4→L5 escalation decision-point precision and avoids information asymmetry if a filing appears mid-cycle (Thursday–Friday).
+
+2. **Supertanker mine-strike unverified-claim gate rule.** If Iran state media claims specific vessel lost to mine strike (with ship name / IMO), set 24h UKMTO verification gate. If unconfirmed by UKMTO/US Navy CENTCOM within 24h, downgrade to Soft signal (Tier 2 Geopolitical) and do NOT trigger L4→L5 escalation. This prevents false positives on propaganda claims while maintaining escalation readiness if independent confirmation emerges. Apply to all future Iran kinetic claims (mines, attacks, casualty counts).
+
+3. **Downstream operator FM trigger rule for Q1 2027.** Set explicit threshold: if Rhine gauge &lt;50 cm + BASF / Covestro / INEOS Cologne / Lyondell Basell issues FM or production-cut announcement, treat as same-day NEW_EVENTS entry (do not wait for 72h refresh). This ensures Q1 2027 Wave 3 cascade detection is real-time, not lagged. Applies to all major EU chemical / energy producers dependent on Rhine naphtha barge supply.
+
+### Global scope: none surfaced
+
+No global-scope non-Hormuz FM events surfaced this run beyond those already tracked: (1) Panama Canal drought advisory (27 Dec draft cut) — already in RECENT_EVENTS_DATA; (2) Intel Fab 28 (Q4–Q1 disruption) — already in FM_TABLE and RECENT_EVENTS_DATA; (3) Foxconn ransomware (resolved) — already in RECENT_EVENTS_DATA; (4) EPNG natural gas pipeline FM (9 Dec) — added to NEW_EVENTS this run; (5) Rhine low-water (ongoing, no new operator FM declared 10–13 Dec) — precondition live but no NEW event. Semiconductor fab / cyberattack / waterway alerts remain live; no NEW incidents emerged in 10–13 Dec window beyond those already on record.
