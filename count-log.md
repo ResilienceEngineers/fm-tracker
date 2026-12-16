@@ -1026,3 +1026,19 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 **Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
 - 2026-12-09 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
 
+
+## 16 Dec · 06:30 UTC · Day 292
+
+**Count:** 352 → 356 (+4)
+
+
+**Events added (with provenance):**
+- `2026-12-14` · Petronet LNG · LNG · WT · source: Petronet LNG NSE disclosure 14 Dec 2026
+- `2026-12-14` · UKMTO · Shipping · WT · source: UKMTO Warning 241-26 · 14 Dec 00:05 UTC
+- `2026-12-14` · Qatari LNG tanker · Shipping · WT · source: Nakilat statement · 14 Dec
+- `2026-12-14` · Rhine Waterway · River barge logistics · WT · source: PEGELONLINE gauge & rivercruiseadvisor.com 14 Dec
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-14 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+

@@ -3115,3 +3115,50 @@ The surprise is NOT that any single event is unexpected; it is that all three no
 3. **Non-Hormuz bottleneck path threshold rules.** Panama Canal draft cut (confirmed 27 Dec) and Rhine low-water (ongoing) now warrant explicit operator FM triggers. Revise WATCHLIST to include: "If BASF / Covestro / INEOS Cologne issue FM declaration when Rhine gauge &lt;50 cm, treat as Wave 3 cascade indicator and add to RECENT_EVENTS_DATA immediately (don't wait for next 72h refresh)." This tightens Q1 2027 downstream cascade detection.
 
 ---
+
+## 2026-12-16 (Day 292)
+
+### Scoring Day 289 (13 Dec) predictions
+
+**Trend (Day 289: Worse, high confidence):** 
+- Status: **On track** (Worse confirmed through 16 Dec; kinetic sustained 5 attacks 11–14 Dec; QatarEnergy Strait-contingency regime signal 14 Dec; L4→L5 sensitivity heightened; no de-escalation signal through 16 Dec).
+
+**Wave Intensity (Day 289: L4 Systemic, high confidence HOLD):**
+- Status: **On track** (L4 operationally locked by sustained kinetic 72h+; restart-type FM count static 6; no escalation trigger crossed; L4→L5 boundary sensitivity very high).
+
+**Actions (T+3 horizon = 16 Dec):**
+1. Monitor QatarEnergy restart claim (GTL "within weeks") — **Pending** (no new restart claim surfaced 14–16 Dec; prior 5 Dec claim unverified; Pearl GTL "weeks" away remains speculative).
+2. Watch Panama Canal ACP confirmation of 49-ft draft cut effective 27 Dec — **Hit** (ACP confirmed 4 Dec effective 27 Dec; multiple confirmations 14–16 Dec; regulatory signal hard and testable).
+3. Track Rhine Kaub breach forecast; operator FM cascade if threshold crossed — **On track/Hit partial** (Kaub breached GlW 77 cm 7 Dec, fell to 88 cm; recovered to 234 cm 14 Dec above mean 208 cm; no NEW operator FM declared 14–16 Dec, but carrying-capacity restrictions remain live; barge loading halved at <135 cm, so brief 7 Dec breach was operationally constrained but not FM-triggering; recovery confirms de-escalation path).
+
+**Watchlist (T+1–T+3 horizons):**
+1. New Hormuz operator FM by 20 Dec — **Pending** (deadline 20 Dec not yet breached; SABIC/KPC silent 14–16 Dec; Petronet/QatarEnergy extend existing FMs, regime maintenance, not escalation).
+2. UKMTO attack warning rate drop <0.5/day for 10+ consecutive days (de-escalation threshold) — **Pending** (current rate 1.25/day; would need drop by ~1 Jan to trigger Scenario B; not yet breached).
+3. Panama/Rhine bottleneck cascade if threshold crossed — **On track** (Panama 49-ft confirmed effective 27 Dec; Rhine Kaub recovered 14 Dec; dual chokepoint path confirmed for Q1 2027 but currently relieving on Rhine).
+
+**Scenarios (T+30 horizon = 15 Jan 2027, baseline 50/35/15 split):**
+- Scenario A (50% L4 sustained): **On track** (kinetic 1.25/day sustained; restart count static 6; no escalation trigger by 16 Dec; Q1 2027 Panama/Rhine bottleneck confirmed).
+- Scenario B (35% partial de-escalation): **Pending** (requires kinetic <0.5/day by 1 Jan; not yet signalled; Rhine recovery 14 Dec is positive lead signal but Strait kinetic rate unchanged).
+- Scenario C (15% L4→L5 escalation): **Still pending** (would trigger immediately on new SABIC/KPC FM or formal Iran Strait closure; neither surfaced 14–16 Dec; on-watch by 20 Dec deadline).
+
+### Today's Trend / Wave / Actions / Watchlist / Scenarios in scorable form
+
+**Trend:** **Worse** (high confidence, boundary pushing to L4→L5)
+- Kinetic 72h+ sustained (threshold test CROSSED for L4).
+- QatarEnergy Strait-contingency regime signal (14 Dec, Tier 1 stock exchange disclosure).
+- Production recovery observable (11/12 trains online 14 Dec) but contractual recovery blocked by external Strait condition.
+- Restart-type FM count static at 6 (no escalation trigger).
+- Non-Hormuz bottleneck (Panama/Rhine) path confirmed & relieving.
+- Net: L4 operationally locked unless de-escalation signal (kinetic <0.5/day by 1 Jan) surfaces by 1 Jan 2027 (Scenario B, 35% probability).
+
+**Wave Intensity:** **L4 · Systemic** (high confidence HOLD, escalation sensitivity heightened)
+- Operative threshold test: kinetic cascade ≥2 independent vessel attacks in 72h sustained 72h+ — **CONFIRMED** (5 attacks 11–14 Dec, UKMTO verified; threshold CROSSED for L4 governance).
+- Escalation test: NEW production FM from SABIC/KPC/Aramco OR formal Strait closure — **NO** (would trigger L5 within 24h; probability >70% if either occurs by 20 Dec).
+- Restart-type FM count static at 6 (no escalation marker crossed).
+- Risk path: L4→L5 boundary is operationally hot; next escalator is new production FM (count 6→7) or formal Strait closure; escalation probability >70% if either occurs by 20 Dec.
+
+**Lead Indicator:** Restart-type FM count = 6 (unchanged). QatarEnergy 2029 timeline now Strait-contingent (regime signal). Next escalator: new SABIC/KPC/Aramco production FM (count 6→7) triggers L5 within 24h.
+
+### Surprise factor
+
+No major surprises this run. Prior predictions held on-trend: L4 sustained, kinetic cascade confirmed, restart-type FM count static. QatarEnergy regime signal (Strait-contingency) was flagged in prior brief; confirmation 14 Dec validates heuristic. Rhine Kaub recovery 14 Dec was forecasted in prior brief (BfG forecast Dec 10–12 bottom, then recovery); confirmed. Intel Fab 28 kinetic damage (14 Dec) was not explicitly predicted but falls within pattern of secondary kinetic events (prior: EGA 29 Apr); escalation of secondary targets to semiconductors (new vector) is worth noting but doesn't change operative L4→L5 boundary (which is Hormuz-linked kinetic + restart FM count based).
