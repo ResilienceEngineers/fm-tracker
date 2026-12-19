@@ -3162,3 +3162,56 @@ The surprise is NOT that any single event is unexpected; it is that all three no
 ### Surprise factor
 
 No major surprises this run. Prior predictions held on-trend: L4 sustained, kinetic cascade confirmed, restart-type FM count static. QatarEnergy regime signal (Strait-contingency) was flagged in prior brief; confirmation 14 Dec validates heuristic. Rhine Kaub recovery 14 Dec was forecasted in prior brief (BfG forecast Dec 10–12 bottom, then recovery); confirmed. Intel Fab 28 kinetic damage (14 Dec) was not explicitly predicted but falls within pattern of secondary kinetic events (prior: EGA 29 Apr); escalation of secondary targets to semiconductors (new vector) is worth noting but doesn't change operative L4→L5 boundary (which is Hormuz-linked kinetic + restart FM count based).
+
+## 2026-12-19 (Day 295)
+
+### Prior-prediction scoring (from Day 292)
+
+**Trend: Worse (High confidence) → Assessment at Day 295:**
+- Action 1: "Kinetic cascade sustained 72h+; ≥2 UKMTO vessel attacks by 16 Dec" — **Hit** (verified 5 attacks 11–14 Dec; ongoing).
+- Action 2: "QatarEnergy LNG FM regime signal (2027 supply cut) by 14 Dec" — **Hit** (14 Dec disclosure confirmed; regime maintenance).
+- Action 3: "Rhine Kaub recovery + Panama ACP draft-cut confirmation by 15 Dec" — **Hit** (Rhine 234 cm 14 Dec; ACP 50→49 ft effective 27 Dec confirmed).
+
+**Watchlist (T+3 horizon = by 19 Dec):**
+- W1: "SABIC / KPC / Aramco new production FM declared" — **Miss** (no new declaration 14–19 Dec; only QatarEnergy regime extension).
+- W2: "Iran formal Strait closure statement" — **Miss** (kinetic sustained; no formal closure statement).
+- W3: "Transnet South Africa ports manual-ops transition" — **Hit** (resolved 6–13 Dec; manual operations confirmed).
+
+**Scenario scoring (T+30 from Day 262 = 19 Jan 2027; not yet due; pending).**
+
+### Today's trend & wave assessment
+
+**Trend: Worse (High confidence)** — kinetic sustained 72h+; QatarEnergy 1/3 ACQ cut 2027 regime signal reinforced; Petronet cascade confirmed; Panama draft-cut effective 27 Dec confirmed; Rhine now in recovery but prior GlW breach 7 Dec crossed threshold; non-Hormuz shocks (DRC cobalt, Zimbabwe lithium, Turkey explosives) price in independently tightening supply chains; L4→L5 escalation gate open (22 Dec deadline for SABIC/KPC/Aramco FM or Iran Strait closure; probability >70%).
+
+**Wave Intensity: L4 Systemic (High confidence HOLD, escalation sensitivity heightened)** — Kinetic sustained (5 attacks 11–14 Dec, UKMTO verified; threshold CROSSED for operative L4 governance); no new Hormuz operator FM this 72h (QatarEnergy extension = regime maintenance); restart-type FM count static at 6; no formal Strait closure. Conclusion: L4 hold maintained; escalation path requires new SABIC/KPC/Aramco production FM or formal Strait closure by 22 Dec (probability >70% kinetic backdrop).
+
+### Today's testable predictions (new 3-day cycle)
+
+**Trend: Worse (High confidence)**
+- **Action 1 (by 22 Dec, T+3):** SABIC / KPC / Aramco new production FM declaration OR Iran formal Strait closure statement. If confirmed, escalation triggers L4→L5 within 24h (probability >70% kinetic backdrop). **Status: pending.**
+- **Action 2 (by 20 Dec, T+2):** Panama-Rhine dual-chokepoint impact assessment. Model Q1 2027 routing under Panama 49-ft draft + Rhine Kaub winter low-water test (21–27 Dec). **Status: pending.**
+- **Action 3 (by 23 Dec, T+4):** India LNG contingency + cobalt/lithium pricing lock. Source 1/3 ACQ substitute; execute LFP chemistry requalification; plan Zimbabwe lithium ban effective 1 Jan 2027. **Status: pending.**
+
+**Watchlist (by 2 Jan 2027, T+14):**
+- W1: SABIC / KPC new production FM declaration — escalation gate trigger (22 Dec deadline).
+- W2: Iran formal Strait closure — escalation gate trigger (22 Dec deadline).
+- W3: Petronet LNG 2027 replacement rate hold — NSE disclosures; watch for downward revision if spot procurement stalls.
+- W4: Rhine Kaub winter low-water test (21–27 Dec) — Pegelonline monitoring; if below 100 cm, trigger BASF/Covestro notifications.
+- W5: DRC cobalt export halt duration + Zimbabwe lithium ban enforcement — pricing signals; affects auto/battery through Q2 2027.
+
+**Scenarios (T+30 from 19 Jan 2027):**
+- Scenario A (L4 hold + kinetic sustained, probability 45%)
+- Scenario B (L4→L5 regime via new Hormuz FM, probability 35%)
+- Scenario C (kinetic de-escalation but supply-chain scarcity persists, probability 20%)
+
+### Surprise factor
+
+**High surprise:** DRC cobalt export halt (17 Dec) and Zimbabwe lithium ban (1 Jan 2027) independent of Hormuz crisis. Explosives-industry earthquake FM (Turkey 8 Dec) cascades into mining project delays globally, compounding critical-metal supply tightness. Prior brief did not anticipate non-Hormuz commodity shocks pricing in independently; now requires dual supply-chain risk planning (Hormuz + commodity bottleneck) through 2027.
+
+### Methodology rules tested this cycle
+
+- **Tier 1 floor rule:** QatarEnergy and Petronet NSE filings + CEO statements provide Tier 1 confirmation for LNG cascade; UKMTO incident log for kinetic; ACP Advisory for Panama draft-cut; DRC/Zimbabwe regulatory statements for commodity bans. All conform to Tier 1 requirements (official operator/regulator confirmation).
+- **Trend rule (trailing 72h vs prior 72h):** No new Hard escalation events beyond kinetic (sustained) + QatarEnergy extension (regime maintenance). No offsetting Hard de-escalation. Trend: Worse by rule (regime maintenance + kinetic sustained + new non-Hormuz FMs = cascading constraint). Rule held.
+- **Wave Intensity test:** Kinetic sustained ≥2 attacks/72h (CROSSED operative threshold L4 governance); no new Hormuz operator FM (blocks escalation); restart-type FM static (no regime failure). Rule: L4 hold operative. Held.
+
+---

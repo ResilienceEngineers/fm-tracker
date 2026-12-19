@@ -2848,3 +2848,31 @@ None. No prior-run hypotheses reached their stop-out dates by 1 Dec 2026.
 ## Resolutions for prior hypotheses
 
 None expired this run.
+
+## 2026-12-19 (Day 295) · Hypothesis Delta
+
+### New hypotheses for this run
+
+**H-012 · Created 2026-12-19 (Day 295) · Stop-out 2026-12-29 (Day 305)**
+- **Hypothesis:** DRC cobalt export halt duration will extend beyond 31 Dec 2026 (minimum 60 days); Zimbabwe lithium ban enforcement will begin on-schedule 1 Jan 2027 and remain in force through at least Q1 2027. Combined effect: cobalt + lithium scarcity prices in independently through Q1–Q2 2027 regardless of Hormuz kinetic direction.
+- **Discriminating observable:** (a) DRC regulator (ARECOMS) statement on halt duration by 29 Dec; (b) Zimbabwe Ministry of Mines statement re-confirming 1 Jan enforcement; (c) Shanghai cobalt futures + lithium carbonate spot prices hold at >3-month-high levels through 29 Dec. Threshold: cobalt ≥RMB/kg level on 29 Dec (CME data); lithium ≥$85k/mt (Benchmark Mineral Intelligence).
+- **Prior probability:** 0.70 (high confidence given regulatory statement + market repricing).
+- **Status:** Open.
+
+**H-013 · Created 2026-12-19 (Day 295) · Stop-out 2026-12-22 (Day 298)**
+- **Hypothesis:** SABIC or KPC will NOT declare new production FM by 22 Dec 2026, despite kinetic sustained at 72h+ ≥2 attacks/week threshold. L4→L5 escalation gate remains open but closed by 22 Dec deadline (probability block).
+- **Discriminating observable:** Tadawul filings (SABIC) + KPC NOC press releases on 20–22 Dec. If neither declares new production FM by 22 Dec 23:59 UTC, hypothesis is Hit. If either declares FM by 22 Dec, hypothesis is Miss.
+- **Prior probability:** 0.60 (prior favors no new FM this cycle; QatarEnergy extension = regime maintenance, not escalation trigger; SABIC/KPC FM likelihood constrained by facility redundancy and alternative routing strategies deployed since Mar 2026).
+- **Status:** Open.
+
+**H-014 · Created 2026-12-19 (Day 295) · Stop-out 2027-01-18 (Day 325, T+30)**
+- **Hypothesis:** Scenario C probability (kinetic de-escalation but supply-chain scarcity persists) will rise from baseline 20% to 30%+ by T+30 (18 Jan 2027) if DRC + Zimbabwe + Turkey FM persist and Hormuz kinetic plateaus at 2–3 attacks/week (no regime escalation to formal Strait closure or new operator FM).
+- **Discriminating observable:** (a) Hormuz kinetic rate 2–3 attacks/week (not escalating to daily cluster); (b) no SABIC/KPC/Aramco new production FM by 15 Jan; (c) no Iran formal Strait closure statement by 15 Jan; (d) DRC + Zimbabwe export restrictions remain in place (no policy reversal); (e) Q1 2027 LNG spot pricing €60–80/MWh (not spiking to €100–120/MWh). All five conditions present = Scenario C probability revises upward to 30%+.
+- **Prior probability:** 0.55 (moderate confidence; depends on sustained kinetic + sustained commodity scarcity; either reversal drops probability back to 20% baseline).
+- **Status:** Open.
+
+### Resolutions for hypotheses whose stop-out passed
+
+None this cycle (all three hypotheses from Day 295 are new; prior hypotheses from Day 292 not yet due for scoring at T+30 horizon).
+
+---

@@ -1042,3 +1042,23 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 **Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
 - 2026-12-14 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
 
+
+## 19 Dec · 04:59 UTC · Day 295
+
+**Count:** 356 → 359 (+3)
+
+
+**Events added (with provenance):**
+- `2026-12-17` · DRC (ARECOMS regulator) · Cobalt · WT · source: Bloomberg Cobalt Watch 17 Dec; Shanghai Metals Market 17 Dec; Polis Analysis 17 Dec
+- `2026-12-16` · Zimbabwe Presidency · Lithium · WT · source: Shanghai Metals Market 17 Dec; SMM 17 Dec
+- `2026-12-16` · UKMTO · Shipping · WT · source: UKMTO Warning 250-26 (16 Dec); ABC News 17 Dec; Gulf News 19 Dec
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-14 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-08 · Explosives supplier (Turkey) · Industrial — REJECTED: FM-class row needs wave 1/2/3; got ''
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-12-02 · Panama Canal Authority · Shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
+

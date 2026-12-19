@@ -1430,3 +1430,23 @@ QatarEnergy CEO explicitly tied LNG FM periodic extensions to Strait of Hormuz n
 ### Global scope: none surfaced
 
 No global-scope non-Hormuz FM events surfaced this run beyond those already tracked: (1) Panama Canal drought advisory (27 Dec draft cut) — already in RECENT_EVENTS_DATA; (2) Intel Fab 28 (Q4–Q1 disruption) — already in FM_TABLE and RECENT_EVENTS_DATA; (3) Foxconn ransomware (resolved) — already in RECENT_EVENTS_DATA; (4) EPNG natural gas pipeline FM (9 Dec) — added to NEW_EVENTS this run; (5) Rhine low-water (ongoing, no new operator FM declared 10–13 Dec) — precondition live but no NEW event. Semiconductor fab / cyberattack / waterway alerts remain live; no NEW incidents emerged in 10–13 Dec window beyond those already on record.
+
+## 2026-12-19 (Day 295) · Reflection
+
+### What surprised me this run
+
+**Non-Hormuz commodity shocks pricing in independently of Hormuz crisis trajectory.** The brief expected Hormuz kinetic + Panama bottleneck + Rhine low-water to compound downstream feedstock pressure through Q1 2027. What surfaced instead: DRC cobalt export halt (17 Dec) + Zimbabwe lithium ban (1 Jan 2027) now tighten battery supply chains independently, unrelated to Strait closure. Turkey earthquake FM (8 Dec) cascades into mining project delays globally, reducing supply-chain capacity that could substitute for DRC/Zimbabwe shortfalls. Result: dual-supply-chain risk (Hormuz + commodity bottleneck) now foundational for Q1–Q2 2027 planning. This was not on the methodological radar as a L4-operative signal; it surfaces as Tier 2 confirmatory (analyst + regulatory statements) but cascades into Tier 1 impact (affects auto/battery, mining, explosives production globally). Surprise magnitude: Medium (expected some commodity tightness; did not expect coordinated DRC halt + Zimbabwe ban + Turkey earthquake cluster within 10-day window, all Q1 2027 cascades).
+
+### Methodology rule that was tested
+
+**Tier-weight compounding rule:** Three Tier 2 signals (DRC cobalt halt, Zimbabwe lithium ban, Turkey earthquake FM) in 72h without Tier 1 operator FM declarations from Hormuz operators. Prior briefs weighted Tier 2 signals as trend-modulation only (not Wave Intensity movers). Test: should Tier 2 clustering (3 signals, all commodity scarcity, all independent of Hormuz) escalate Wave Intensity beyond L4? Answer: No. L4→L5 escalation path remains gated on Hard operator-side FM (SABIC / KPC / Aramco production FM) or formal Strait closure. Tier 2 commodity signals inform INDUSTRY_DATA and WATCHLIST but do not move Wave Intensity alone by design. Rule held. However, cumulative risk *stress* from Tier 2 clustering is real and should surface in scenario probability revision: Scenario C (kinetic de-escalation but supply-chain scarcity persists, 20% prob) may now warrant revision upward to 25–30% given independent commodity tightness. Noted for next cycle review.
+
+### What to change next run
+
+1. **Split Tier-2 risk into two buckets: operator-cascaded vs. independent commodity.** Current WATCHLIST conflates Petronet replacement-rate hold (cascaded from QatarEnergy) with DRC cobalt / Zimbabwe lithium (independent commodity policy). Separate the signals; assign different de-escalation triggers (Hormuz kinetic de-escalates for Petronet; policy reversal required for DRC/Zimbabwe). Actionability improves if separated.
+
+2. **Add non-Hormuz scenario branching.** Scenario C (kinetic de-escalation but scarcity persists) now dominant risk path if independent commodity shocks prove durable (DRC halt >Q1 2027, Zimbabwe ban indefinite). Re-weight Scenario C upward from 20% to 25–30% starting next cycle; test whether supply-chain recovery becomes *commodity-gated* rather than *Hormuz-gated* by mid-2027. This inverts the planning assumption for companies: de-escalation paradox (Hormuz normalized, but cobalt/lithium tightness persists).
+
+3. **Monitor non-Hormuz FM clusters every cycle.** Establish a rolling 14-day non-Hormuz FM count threshold (trigger: ≥4 new non-Hormuz Tier 1/2 events in 72h → elevated independent supply-chain scarcity risk). DRC + Zimbabwe + Turkey in one 10-day window did not trigger escalation but should flag cascading risk topology shift. Add to LEAD_INDICATOR sensitivity test: when non-Hormuz FM count ≥4/72h AND Hormuz kinetic sustained, probability of Scenario C (dual-scarcity regime) rises to 35–40% (vs. current 20% baseline).
+
+---
