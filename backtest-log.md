@@ -3215,3 +3215,31 @@ No major surprises this run. Prior predictions held on-trend: L4 sustained, kine
 - **Wave Intensity test:** Kinetic sustained ≥2 attacks/72h (CROSSED operative threshold L4 governance); no new Hormuz operator FM (blocks escalation); restart-type FM static (no regime failure). Rule: L4 hold operative. Held.
 
 ---
+
+## 2026-12-22 (Day 298)
+
+**Prior Brief (Day 295 · 19 Dec) Predictions:**
+
+### Actions (T+3 horizon 22 Dec)
+1. Escalation gate monitoring by 22 Dec; probability Iran formal closure ~40%; trigger escalation-response playbooks if announced — **PENDING, tracking toward HIT** (kinetic sustained, Iran defiant per Al Jazeera 21 Dec, formal closure not announced by 22 Dec 06:00 UTC but probability remains ~40% 22-24 Dec window).
+2. Panama Canal draft and Rhine gauge watch effective 27 Dec; trigger shipping procurement shift; monitor Kaub recovery to >100 cm by 2 Jan — **ON TRACK** (draft cut confirmed effective 27 Dec; Kaub recovered 234 cm 14 Dec in recovery trend).
+3. Non-Hormuz commodity scarcity pricing by 1 Jan 2027; brief procurement teams on DRC cobalt 23 Dec and Zimbabwe lithium 1 Jan — **ON TRACK** (DRC halt effective 23 Dec confirmed; Zimbabwe ban effective 1 Jan 2027 confirmed).
+
+### Watchlist (T+1/T+3 horizon as stated)
+1. Iran formal Strait closure 22-24 Dec (probability ~40%) — **PENDING** (by 22 Dec 06:00 UTC, no formal closure announced; probability ~40% remains for 22-24 Dec window).
+2. SABIC/KPC new production FM by 24 Dec (probability >60% kinetic backdrop) — **PENDING** (no new restart-type FM declared 19-22 Dec; gate closed today).
+3. Panama 49 ft effective 27 Dec — **CONFIRMED HIT** (ACP advisory confirmed; effective 27 Dec).
+4. Rhine Kaub >100 cm by 2 Jan — **PENDING** (Kaub recovery trend confirmed 234 cm 14 Dec; watch continues).
+5. Edison/Petronet replacement >75% through Q1 — **CONFIRMED PARTIAL HIT** (>80% replacement as of 18 Dec; watch continues Jan-Feb).
+
+### Scenarios (T+30 horizon 21 Jan)
+- Scenario A (45%): L4 maintained; kinetic sustained; operator FM regime unchanged; Panama/Rhine cascade Q1 baseline — **ON TRACK** (kinetic sustained, restart count static, operator FM regime unchanged through 22 Dec; watch 22-24 Dec decision point).
+- Scenario B (35%): L4→L5 escalation if formal closure or new operator FM declared by 24 Dec; multiple cascaded FMs follow — **CONTINGENT PENDING** (escalation gate closed 19-22 Dec; probability ~35% if formal closure announced or new operator FM declared by 24 Dec).
+- Scenario C (20%): De-escalation if kinetic stand-down 23-26 Dec; Strait normalizes by 2 Jan — **LOW PROBABILITY REMAINS** (probability ~20% upside scenario; no kinetic stand-down signal 19-22 Dec).
+
+**Today's Trend & Wave (22 Dec 06:00 UTC):**
+- **Trend: SAME** (kinetic maintained, operator FM regime unchanged, restart count static; offsetting Panama/Rhine bottleneck and de-escalation signals)
+- **Wave Intensity: L4 HOLD** (kinetic threshold CROSSED for operative governance; escalation gate CLOSED pending formal Strait closure or new operator FM by 24 Dec)
+- **Confidence: High** on both; escalation sensitivity VERY HIGH 22-24 Dec window
+
+**Surprise Factor:** None. Signals tracked expectations through 22 Dec. Kinetic threshold CROSSED and escalation gate remained closed as forecasted. QatarEnergy FM extension to May 2027 and 1/3 2027 supply cut were within expectations (regime maintenance, not escalation trigger). Panama Canal draft cut, Rhine recovery, Turkish earthquake FM all within prior briefing watchlist. DRC cobalt halt 23 Dec and Zimbabwe lithium ban 1 Jan 2027 on-track. Soft: One potential surprise if Iran announces formal Strait closure 22-24 Dec (would trigger L4→L5 within 24h per forecast); probability ~40% remains through 24 Dec decision point.

@@ -1062,3 +1062,25 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 **Near-duplicates not counted (§5c — same incident already in ledger):**
 - 2026-12-02 · Panama Canal Authority · Shipping → duplicates existing `2026-12-02 · Panama Canal Authority · Container / LNG shipping`
 
+
+## 22 Dec · 03:52 UTC · Day 298
+
+**Count:** 359 → 367 (+8)
+
+
+**Events added (with provenance):**
+- `2026-12-21` · Iran IRGC Navy · Strait of Hormuz shipping · WT · source: Al Jazeera 21 Dec / UKMTO warnings 255-257
+- `2026-12-27` · Panama Canal Authority · Container / dry-bulk shipping · WT · source: ICIS 3 Dec / IntelliNews 7 Dec / PCA advisory 2 Dec
+- `2026-12-23` · DRC (ARECOMS) · Cobalt / battery materials · WT · source: ARECOMS regulatory notice 17 Dec
+- `2026-01-01` · Zimbabwe Presidency · Lithium concentrate export · WT · source: Polis Analysis 17 Dec
+- `2026-12-18` · Transnet Port Terminals · Container shipping · W2T4 · source: Transnet statement 18 Dec / MSN South Africa 18 Dec
+- `2026-12-03` · LyondellBasell · Ethylene / chemical · W1T1 · source: ChemNet 3 Dec / Goldman Sachs Industrials Conference 3 Dec
+- `2026-12-20` · Iran IRGC Navy · Strait of Hormuz shipping · WT · source: UKMTO warning 257-26 / gCaptain 21 Dec
+- `2026-12-15` · Iran IRGC Navy · Strait of Hormuz shipping · WT · source: UKMTO warning 253-26 / Haverell 21 Dec
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-18 · QatarEnergy · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-14 · Petronet LNG · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-18 · Turkish explosives supplier · Industrial / explosives — REJECTED: FM-class row needs wave 1/2/3; got ''
+

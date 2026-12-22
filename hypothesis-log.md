@@ -2876,3 +2876,42 @@ None expired this run.
 None this cycle (all three hypotheses from Day 295 are new; prior hypotheses from Day 292 not yet due for scoring at T+30 horizon).
 
 ---
+
+## New Hypotheses
+
+### H-034 · Created 2026-12-22 (Day 298) · Stop-out 2027-01-12 (Day 318)
+**Hypothesis:** Iran formal Strait closure announcement by 24 Dec 2026 triggers L4→L5 escalation within 24h (probability prior: ~40%; posterior post-announcement: >90% escalation triggered).
+
+**Discriminating observable:** Iran announces formal Strait closure via IRGC statement, state media (IRNA/Press TV), or UN communication by 24 Dec 06:00 UTC. UKMTO/MARAD advisories will confirm closure effect on shipping. Multiple operator FM declarations (EGA, Qatalum, BAPCO, Lotte Chemical, Petronet cascaded) will follow within 72h of announcement.
+
+**Prior probability:** 0.40 (based on IRGC defiant rhetoric 21 Dec and kinetic sustained 72h+ backdrop).
+
+**Status:** Open. Stop-out 12 Jan 2027 (Day 318) — if Iran does not announce formal closure by 24 Dec, hypothesis fails and L4 governance holds through mid-January.
+
+---
+
+### H-035 · Created 2026-12-22 (Day 298) · Stop-out 2027-01-07 (Day 304)
+**Hypothesis:** Restart-type FM count rises from 6 to 7+ by 7 Jan 2027 signaling L4→L5 boundary passage; cascaded FMs follow within 72h of new restart-type FM declaration (KPC#3, SABIC "cannot estimate" lift, or Edison/Petronet intensification).
+
+**Discriminating observable:** Tadawul/stock-exchange filing from SABIC or KPC with "cannot estimate" or extended FM language; Edison/Petronet FM notified to buyers with <30% supply recovery projection for Q1 2027. Count rises to 7+ in events.csv.
+
+**Prior probability:** 0.35 (probability >60% kinetic backdrop if Strait closure announced; probability 15-20% if kinetic sustained without closure).
+
+**Status:** Open. Stop-out 7 Jan 2027 (Day 304) — if no new restart-type FM declared by 7 Jan, hypothesis fails and L4 governance holds through mid-January.
+
+---
+
+### H-036 · Created 2026-12-22 (Day 298) · Stop-out 2027-02-01 (Day 330)
+**Hypothesis:** Panama Canal draft restriction 49 ft (27 Dec effective) + Rhine Kaub gauge <90 cm (prior breach 7 Dec passed, recovery trend confirmed 234 cm 14 Dec) + Hormuz kinetic sustained = cascaded production FM from EU chemical/industrial base (BASF, Covestro, INEOS Cologne MDI/polyols) by 15 Jan 2027 if Strait normalcy does not re-establish by 10 Jan (probability prior 25%→posterior if gate fails 50%+).
+
+**Discriminating observable:** BASF/Covestro Tadawul/stock-exchange FM declaration citing naphtha barge feedstock constraints Jan 2027. Kaub gauge remains <100 cm through 10 Jan (threshold for BASF/Covestro barge capacity normalization). No de-escalation signal from Hormuz by 10 Jan.
+
+**Prior probability:** 0.25 (soft background escalation path; requires all three conditions aligned: Panama 49 ft + Rhine gauge <100 cm + Hormuz kinetic sustained).
+
+**Status:** Open. Stop-out 1 Feb 2027 (Day 330) — if BASF/Covestro FM declared by 15 Jan, hypothesis HIT (probability moves to posterior >70%); if no FM declared by 1 Feb, hypothesis MISS (downstream cascade did not trigger).
+
+---
+
+## Resolutions for prior hypotheses
+
+None. All open hypotheses from prior runs remain active (H-031, H-032, H-033 on Strait closure timing, restart count escalation, and Q1 2027 downstream cascade).
