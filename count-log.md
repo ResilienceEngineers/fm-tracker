@@ -1084,3 +1084,13 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - 2026-12-14 · Petronet LNG · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
 - 2026-12-18 · Turkish explosives supplier · Industrial / explosives — REJECTED: FM-class row needs wave 1/2/3; got ''
 
+
+## 25 Dec · 00:07 UTC · Day 301
+
+**Count:** 367 → 369 (+2)
+
+
+**Events added (with provenance):**
+- `2026-12-24` · UKMTO · Strait of Hormuz shipping · WT · source: UKMTO Warning 258-26 24 Dec 2026
+- `2026-12-01` · Zimbabwe Presidency · Lithium / battery materials · WT · source: Mining Zimbabwe via Metal.com 17 Dec
+

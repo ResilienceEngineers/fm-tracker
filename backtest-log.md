@@ -3243,3 +3243,31 @@ No major surprises this run. Prior predictions held on-trend: L4 sustained, kine
 - **Confidence: High** on both; escalation sensitivity VERY HIGH 22-24 Dec window
 
 **Surprise Factor:** None. Signals tracked expectations through 22 Dec. Kinetic threshold CROSSED and escalation gate remained closed as forecasted. QatarEnergy FM extension to May 2027 and 1/3 2027 supply cut were within expectations (regime maintenance, not escalation trigger). Panama Canal draft cut, Rhine recovery, Turkish earthquake FM all within prior briefing watchlist. DRC cobalt halt 23 Dec and Zimbabwe lithium ban 1 Jan 2027 on-track. Soft: One potential surprise if Iran announces formal Strait closure 22-24 Dec (would trigger L4→L5 within 24h per forecast); probability ~40% remains through 24 Dec decision point.
+
+## 2026-12-25 (Day 301)
+
+**Prior prediction (Day 298 · 22 December):**
+- Trend: Same (High confidence)
+- Wave Intensity: L4 Systemic (High confidence HOLD)
+- Actions: (1) Monitor SABIC/KPC/Aramco FM declaration 25 Dec, (2) Track Iran formal Strait closure, (3) Watch Panama draft / Rhine Kaub chokepoint evolution
+- Watchlist: (1) UKMTO vessel strike cluster 72h+ sustained, (2) QatarEnergy LNG 2027 cut formalization, (3) Turkish explosives FM timeline, (4) Rhine Kaub gauge recovery, (5) Transnet FM lift
+- Scenarios: A (55% kinetic sustained, L4 hold), B (25% operator FM escalation, L4→L5), C (20% Rhine cascade, secondary L4→L5)
+
+**Actual outcome (Day 301 · 25 December):**
+- **Trend: Same** ✓ Hit (Kinetic sustained UKMTO 258-26 24 Dec; operator FM regime static; restart-type FM count static at 6)
+- **Wave Intensity: L4 Systemic** ✓ Hit (Kinetic threshold CROSSED; escalation gate CLOSED; no new operator FM 22–25 Dec)
+- **Action 1: Monitor SABIC/KPC/Aramco** → Miss (no new FM declared 22–25 Dec; monitoring ongoing through 27 Dec)
+- **Action 2: Track Iran formal Strait closure** → Miss (no announcement by 25 Dec; probability ~25% by 27 Dec remains open)
+- **Action 3: Watch Panama/Rhine chokepoint** → Hit (Panama draft restriction effective 27 Dec confirmed ACP Advisory A-44-2026; Rhine Kaub gauge falling toward 81 cm critical threshold, Maersk surcharge ladder active 22 Dec)
+- **Watchlist 1: UKMTO cluster** → Hit (UKMTO 258-26 24 Dec confirms cluster sustained 20–24 Dec, 4+ strikes confirmed)
+- **Watchlist 2: QatarEnergy 2027 cut** → Hit (Edison investor statement 18 Dec confirms FM extension to May 2027 + 1/3 ACQ cut formalized Petronet NSE filing 14 Dec)
+- **Watchlist 3: Turkish explosives timeline** → Pending (FM unlifted as of 25 Dec; deliveries deferred to 2027; 90-day tail extends into Q1 2027)
+- **Watchlist 4: Rhine Kaub recovery** → Miss/Surprise (gauge did not recover; instead falling toward 81 cm by 27–28 Dec; prior brief expected recovery, actual trend reversed)
+- **Watchlist 5: Transnet FM lift** → Hit (lifted 18 Dec per prior brief)
+
+**Scenario scoring (T+30 horizon = 25 Jan 2027):**
+- Scenario A (55%): Kinetic sustained + operator FM static + non-Hormuz cascades compress margins. Status: ON TRACK (kinetic sustained, restart count static at 6, DRC cobalt ban effective 23 Dec, Zimbabwe lithium effective 1 Jan confirmed). Probability adjusted: **60%** (upside due to confirmed non-Hormuz cascades already in motion).
+- Scenario B (25%): Operator FM escalation OR formal Strait closure L4→L5. Status: NOT TRIGGERED (no SABIC/KPC/Aramco new FM 22–25 Dec; no Iran formal closure; probability rising to ~30% by 27 Dec window). Probability adjusted: **25%** (threshold still open, 72h remaining in escalation window).
+- Scenario C (20%): Rhine Kaub breach + EU operator FM cascade. Status: HIGH-ALERT (gauge falling faster than forecast; Maersk already active €455/40ft surcharge at 81 cm threshold; BASF/Covestro FM risk >60% if breach sustained). Probability adjusted: **15%** (earlier execution risk; may trigger 5–10 Jan instead of mid-January, compressing timeline).
+
+**Surprise factor:** Rhine Kaub gauge trend reversed (prior brief expected recovery per BfG forecast; actual trend shows continued decline). This is the strongest surprise signal this run. Maersk low-water surcharge ladder (22 Dec) makes the critical threshold (81 cm) operational within 5 days (27–28 Dec ETA), creating compressed execution window for Scenario C (Rhine cascade + EU operator FM) from "low probability" to "elevated risk" status. Combined with DRC cobalt + Zimbabwe lithium confirmed regulatory executions (23 Dec, 1 Jan), compound non-Hormuz cascade path is now asymmetrically weighted toward higher cost/scarcity outcome in Q1 2027.
