@@ -1094,3 +1094,18 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - `2026-12-24` · UKMTO · Strait of Hormuz shipping · WT · source: UKMTO Warning 258-26 24 Dec 2026
 - `2026-12-01` · Zimbabwe Presidency · Lithium / battery materials · WT · source: Mining Zimbabwe via Metal.com 17 Dec
 
+
+## 28 Dec · 00:58 UTC · Day 304
+
+**Count:** 369 → 371 (+2)
+
+
+**Events added (with provenance):**
+- `2026-12-27` · UKMTO · Shipping / crude oil / tankers · WT · source: UKMTO Warning 271-26
+- `2026-12-26` · UKMTO · Shipping / crude oil / tankers · WT · source: UKMTO Warnings 268-26 / 270-26
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-12-23 · DRC (Mines Ministry) · Cobalt / battery materials → duplicates existing `2026-12-23 · DRC (ARECOMS) · Cobalt / battery materials`
+- 2026-12-01 · Zimbabwe (Mines Ministry) · Lithium / battery materials → duplicates existing `2026-12-01 · Zimbabwe Presidency · Lithium / battery materials`
+
