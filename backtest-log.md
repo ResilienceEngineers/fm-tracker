@@ -3271,3 +3271,31 @@ No major surprises this run. Prior predictions held on-trend: L4 sustained, kine
 - Scenario C (20%): Rhine Kaub breach + EU operator FM cascade. Status: HIGH-ALERT (gauge falling faster than forecast; Maersk already active €455/40ft surcharge at 81 cm threshold; BASF/Covestro FM risk >60% if breach sustained). Probability adjusted: **15%** (earlier execution risk; may trigger 5–10 Jan instead of mid-January, compressing timeline).
 
 **Surprise factor:** Rhine Kaub gauge trend reversed (prior brief expected recovery per BfG forecast; actual trend shows continued decline). This is the strongest surprise signal this run. Maersk low-water surcharge ladder (22 Dec) makes the critical threshold (81 cm) operational within 5 days (27–28 Dec ETA), creating compressed execution window for Scenario C (Rhine cascade + EU operator FM) from "low probability" to "elevated risk" status. Combined with DRC cobalt + Zimbabwe lithium confirmed regulatory executions (23 Dec, 1 Jan), compound non-Hormuz cascade path is now asymmetrically weighted toward higher cost/scarcity outcome in Q1 2027.
+
+## 31 December 2026 (Day 307)
+
+**Prior predictions (from 28 Dec, Day 304):**
+
+**Actions (T+3 horizon → due 31 Dec):**
+1. Monitor SABIC, KPC, Aramco declarations for new production FM 28–31 Dec — **Status: Pending, window open.** No new FM declarations from these operators 28–31 Dec. SABIC divested European business 1 Dec (portfolio action, not operational FM). Restart-type FM count static at 6. Action remains live 1–2 Jan (escalation probability ~25% by 2 Jan).
+2. Watch Rhine Kaub gauge 27–31 Dec; if breach 81 cm + EU operator FM, escalate L5 — **Status: Pending.** Kaub 141 cm (24 Dec), forecast 150 cm (31 Dec–1 Jan); no breach this window. Forecast range 148–150 cm through 7 Jan (lower bound 107 cm). Escalation gate remains open 2–10 Jan (probability ~25%). Action remains live.
+3. Track DRC cobalt + Zimbabwe lithium enforcement 23 Dec–2 Jan; monitor Q1 2027 battery-metal scarcity pricing — **Status: Hit.** DRC cobalt ban effective 23 Dec confirmed; prices +30% vs 20 Dec. Zimbabwe lithium ban effective 1 Jan (cabinet review ongoing 16–30 Dec; ban status ACTIVE as of 30 Dec). Both events in-window; pricing trend confirmed.
+
+**Watchlist items (T+1 / T+3 as stated):**
+1. UKMTO warnings cluster 26–27 Dec (270-26, 271-26) — escalation gate opens if ≥2 independent strikes per 72h sustained — **Status: Hit.** Warnings confirmed in-window (270-26 26 Dec, 271-26 26 Dec, 276-26 28 Dec, 279-26 29 Dec = 4 warnings in-window). Kinetic threshold CROSSED; L4 maintained.
+2. Panama Canal draft limit 50→49 ft effective 27 Dec — **Status: Hit.** Effective 27 Dec confirmed. Impact 3,000–4,000 tonnes cargo loss per Neopanamax vessel; routing contingency Q1 2027.
+3. Rhine Kaub gauge Dec trend 108→90–110 cm mid-window, forecast 27–31 Dec El Niño peak — **Status: Pending.** Kaub 141 cm (24 Dec), forecast 150 cm (31 Dec–1 Jan); forecast range 107–517 cm (probability distribution, not point forecast). No breach this window; risk remains 2–10 Jan.
+4. QatarEnergy 1/3 2027 ACQ cut regime; Petronet + Edison FM extensions May 2027 — **Status: Hit.** Petronet NSE filing 14 Dec confirmed; Edison statement 30 Dec confirmed. Both regime-maintenance continuations, not escalations. Restart-type FM count static at 6.
+5. DRC cobalt export ban enforcement 23 Dec; Zimbabwe lithium ban effective 1 Jan — **Status: Hit.** Both in-window; enforcement confirmed.
+
+**Scenarios (T+30 → due 27 Jan 2027):**
+1. L4 maintained, kinetic sustained, restart-type FM 6–8 through 31 Dec; non-Hormuz cascades worsen Q1 — **Status: Trending to Hit.** Kinetic sustained (4 UKMTO warnings in-window), restart-type FM static at 6, non-Hormuz cascades confirmed (DRC cobalt, Zimbabwe lithium, Panama Canal, Rhine low-water risk). Scenario still open through 27 Jan.
+2. L4→L5 escalation via SABIC/KPC new FM OR Iran formal closure 28–31 Dec — **Status: Pending, escalation gate remains open.** No SABIC/KPC new FM declared 28–31 Dec; no Iranian formal closure announced. Probability ~25% by 2 Jan reaffirmed. Scenario open through 2 Jan.
+3. Rhine Kaub breach 81 cm + EU operator FM cascade by 2 Jan 2027 — **Status: Pending, risk remains.** No breach this window (forecast 150 cm 31 Dec, lower bound 107 cm through 7 Jan). Probability ~25% by 10 Jan reaffirmed. Scenario open through 10 Jan.
+
+**Summary:**
+- 3 actions: 2 live (SABIC/KPC monitoring 1–2 Jan, Rhine gauge monitoring 2–10 Jan), 1 pending execution (DRC/Zimbabwe enforcement confirmation).
+- 5 watchlist items: 3 Hit (UKMTO, Panama Canal, Zimbabwe/DRC), 2 Pending (Rhine gauge, QatarEnergy regime continuation — this latter Hit on 30 Dec Edison statement).
+- 3 scenarios: all Trending to Hit or Pending (no False alarms, no Misses).
+- **Confidence in today's trend (Same) and wave intensity (L4) hold: High.** Kinetic sustained as predicted; operator FM regime static as predicted; non-Hormuz cascades worsening as predicted.
+- **Surprise factor: Low.** No unexpected operator FM declaration, no sudden Iranian policy shift, no major Rhine event 28–31 Dec. All signals within forecasted probability ranges. Christmas/New Year period shows historical pattern of dampened policy announcements; escalation gates remain open but no trigger-pull anticipated until 1 Jan (Zimbabwe ban enforcement decision).

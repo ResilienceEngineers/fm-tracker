@@ -1109,3 +1109,23 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - 2026-12-23 · DRC (Mines Ministry) · Cobalt / battery materials → duplicates existing `2026-12-23 · DRC (ARECOMS) · Cobalt / battery materials`
 - 2026-12-01 · Zimbabwe (Mines Ministry) · Lithium / battery materials → duplicates existing `2026-12-01 · Zimbabwe Presidency · Lithium / battery materials`
 
+
+## 31 Dec · 02:34 UTC · Day 307
+
+**Count:** 371 → 371 (+0)
+
+
+**Events added:** none
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-14 · Petronet LNG · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-30 · Edison · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+- 2026-12-16 · Zimbabwe Ministry · Lithium / battery materials — REJECTED: invalid indicator_class: 'Signal' (must be one of ['Analyst', 'Carrier-advisory', 'FM', 'Geopolitical', 'Industry', 'Insurance', 'NAVTEX', 'NOTAM', 'Regulatory', 'Reserve', 'Restart', 'Sanction'])
+
+
+**Near-duplicates not counted (§5c — same incident already in ledger):**
+- 2026-12-29 · UKMTO · Shipping / crude oil / tankers → duplicates existing `2026-12-27 · UKMTO · Shipping / crude oil / tankers`
+- 2026-12-28 · UKMTO · Shipping / crude oil / tankers → duplicates existing `2026-12-27 · UKMTO · Shipping / crude oil / tankers`
+- 2026-12-23 · DRC Ministry · Cobalt / battery materials → duplicates existing `2026-12-23 · DRC (ARECOMS) · Cobalt / battery materials`
+
