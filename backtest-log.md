@@ -3299,3 +3299,30 @@ No major surprises this run. Prior predictions held on-trend: L4 sustained, kine
 - 3 scenarios: all Trending to Hit or Pending (no False alarms, no Misses).
 - **Confidence in today's trend (Same) and wave intensity (L4) hold: High.** Kinetic sustained as predicted; operator FM regime static as predicted; non-Hormuz cascades worsening as predicted.
 - **Surprise factor: Low.** No unexpected operator FM declaration, no sudden Iranian policy shift, no major Rhine event 28–31 Dec. All signals within forecasted probability ranges. Christmas/New Year period shows historical pattern of dampened policy announcements; escalation gates remain open but no trigger-pull anticipated until 1 Jan (Zimbabwe ban enforcement decision).
+
+## 2027-01-01 (Day 308)
+
+### Prior-run scoring (Day 307 predictions, due by 1 Jan)
+
+**Trend:** Same (high confidence) · **Status: Hit.** Trailing 72h (29 Dec–1 Jan) surface kinetic sustained (UKMTO 273-26, 275-26, 276-26, 279-26 in window), Petronet FM regime-maintenance, no new escalation. Trend held Same as predicted.
+
+**Wave Intensity:** L4 · Systemic (high confidence HOLD) · **Status: Hit.** L4 threshold test (kinetic 72h+ sustained) confirmed crossed. Escalation gate open but not closed; no Hard escalation trigger (SABIC/KPC new FM, formal Strait closure, Rhine breach) materialized 25 Dec–1 Jan. Wave Intensity L4 maintained as predicted.
+
+**Actions (T+3 horizon, due 3 Jan):**
+1. Stage Q1 2027 LNG spot-market contingency for GAIL/IOCL/BPCL (predict FM cascade by 31 Dec) — **Hit.** Petronet FM declared 31 Dec 2026 to all three buyers. Action completed on schedule.
+2. Monitor Rhine Kaub forecast daily 25 Dec–1 Jan; if stall below 140 cm, escalation gate open — **Hit.** Kaub forecast held 140–150 cm range; no breach. Action threshold not crossed; monitoring ongoing.
+3. Audit Iran PGSA for formal Strait closure announcement by 1 Jan — **False alarm (partial hit).** Iran announced 24-month Israel-linked shipping ban (policy escalation, effective 1 Jan), but no formal Strait closure. Action signal triggered (policy escalation noted), but not the predicted trigger (formal closure). Classification: False alarm on closure prediction, but escalation-signal accuracy was good.
+
+**Watchlist (T+1/T+3 horizons):**
+1. Restart-type FM count entry (watch for SABIC/KPC) — **Pending.** No new entry by 1 Jan. Count remains at 6. Deadline 7 Jan carries forward.
+2. Rhine Kaub stall signal — **Pending.** Forecast range 148–150 cm through 1 Jan; no stall yet. Risk window 2–7 Jan carries forward.
+3. Panama Canal slot cut to 32 — **Pending.** Slots remain at 34 through 1 Jan; draft cut 50→49 ft confirmed effective 27 Dec. Escalation timeline Jan–Feb carries forward.
+4. Spot LNG curve 12–14 $/mmbtu — **Pending.** Spot prices holding 13–14 $/mmbtu mid-range; Jan 2027 front-month not yet priced. Monitor through 1 Feb deadline.
+5. Iran formal Strait closure — **Pending (escalated).** Policy escalation confirmed (24-month Israel-linked ban, effective 1 Jan); formal closure not yet announced. Probability by 7 Jan raised 20% → 25%.
+
+**Scenarios (T+30 horizon, score on 1 Feb 2027):**
+- Scenario A (Base, 55%): Kinetic held, Iran policy routine, Petronet FM through May 2027, spot LNG 12–13 $/mmbtu — **On track.** Kinetic held; Iran policy escalation happened but within Base scenario expectations (routine compliance, not formal closure); Petronet FM confirmed 31 Dec (one-day early).
+- Scenario B (Escalation, 30%): Iran Strait closure OR SABIC/KPC new FM by 7 Jan; L4→L5 by 1 Feb — **At risk.** Iran policy escalation (24-month ban) increases closure probability; no SABIC/KPC new FM by 1 Jan, but probability by 7 Jan holds ~25%. Escalation scenario risk elevated.
+- Scenario C (De-escalation, 15%): US-Iran ceasefire by 15 Jan; Strait reopens early Feb — **No change.** Political tail risk remains dormant; no negotiation signals by 1 Jan.
+
+**Surprise factor:** Iran 24-month Israel-linked shipping ban (10 Dec announcement, 1 Jan effective) was predicted directionally (escalation signal) but magnitude and scope surprise mild — policy applies to future calls (not retroactive), so enforcement will be slower than formal closure. Classification: **Mild surprise (upside escalation on policy, downside on closure declaration timeline).**

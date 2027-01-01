@@ -2915,3 +2915,25 @@ None this cycle (all three hypotheses from Day 295 are new; prior hypotheses fro
 ## Resolutions for prior hypotheses
 
 None. All open hypotheses from prior runs remain active (H-031, H-032, H-033 on Strait closure timing, restart count escalation, and Q1 2027 downstream cascade).
+
+## 2027-01-01 (Day 308) · Hypothesis Log
+
+### New hypotheses for this run
+
+**H-067 · Created 2027-01-01 (Day 308) · Stop-out 2027-01-07 (Day 314)**
+- **Hypothesis:** Iran will announce a formal Strait closure (distinct from 24-month Israel-linked shipping ban) by 7 January 2027, triggered by escalation of US naval blockade or new Israeli military action.
+- **Discriminating observable:** Iran PGSA or IRNA official statement containing language "Strait of Hormuz is closed to all foreign shipping" or "PGSA will not issue transit permits until [date]". Source: Iran IRNA English service, PGSA X account, UKMTO formal closure notice (distinct from incident warnings).
+- **Prior probability:** 0.20 (matches Day 307 escalation gate probability estimate).
+- **Status:** Open.
+
+**H-068 · Created 2027-01-01 (Day 308) · Stop-out 2027-01-07 (Day 314)**
+- **Hypothesis:** SABIC or KPC will declare a new production-side FM with restart-contingent language ("even when Strait reopens," "contingent on Hormuz normalcy") by 7 January 2027, signalling operator belief in extended closure.
+- **Discriminating observable:** Tadawul filing (SABIC) or KPC press release containing FM language and restart date estimate (or "cannot estimate"). Tier-1 source; search term "FM" OR "force majeure" OR "cannot estimate" in company filings.
+- **Prior probability:** 0.25 (matches Day 307 escalation gate probability estimate).
+- **Status:** Open.
+
+**H-069 · Created 2027-01-01 (Day 308) · Stop-out 2027-01-07 (Day 314)**
+- **Hypothesis:** Rhine Kaub water-level forecast will stall below 140 cm for 3+ consecutive days (2–7 Jan), and a major EU chemical operator (BASF, Covestro, Evonik) will declare a production FM within 48h of forecast stall, triggering EU-wide inland logistics cascade.
+- **Discriminating observable:** BfG 14-day forecast (published 06:00 UTC daily) shows Kaub lower-bound <140 cm for 3+ days; operator FM filing on Tadawul equivalent (EU exchange) or press release citing Rhine low water.
+- **Prior probability:** 0.20 (conditional on El Niño peak stall, roughly 25% of ensemble forecast range by meteorological services).
+- **Status:** Open.

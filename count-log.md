@@ -1129,3 +1129,16 @@ All 128 prior rows backfilled with `indicator_class=FM` and `tier=1` (they all p
 - 2026-12-28 · UKMTO · Shipping / crude oil / tankers → duplicates existing `2026-12-27 · UKMTO · Shipping / crude oil / tankers`
 - 2026-12-23 · DRC Ministry · Cobalt / battery materials → duplicates existing `2026-12-23 · DRC (ARECOMS) · Cobalt / battery materials`
 
+
+## 1 Jan · 00:23 UTC · Day 308
+
+**Count:** 371 → 372 (+1)
+
+
+**Events added (with provenance):**
+- `2026-12-10` · Iran PGSA · Shipping / Strait of Hormuz routing · WT · source: Iran PGSA X statement 10 Dec 2026; effective 1 Jan 2027
+
+
+**Events rejected (validation failed → events-quarantine.csv, re-presented next run):**
+- 2026-12-31 · Petronet LNG · LNG — REJECTED: FM-class row needs wave 1/2/3; got ''
+
